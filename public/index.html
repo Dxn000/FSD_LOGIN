@@ -1,0 +1,2098 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IronNow Bengaluru | Local Dhobi Pressing & Premium Steam Ironing</title>
+    <meta name="description"
+        content="IronNow – Bengaluru's premier ironing aggregator. Book doorstep pickup or find verified local dhobis in Indiranagar, Koramangala, HSR Layout & Whitefield.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.tailwindcss.com?plugins=typography,forms,aspect-ratio"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'], heading: ['Outfit', 'sans-serif'] },
+                    colors: {
+                        brand: { 50: '#eff6ff', 100: '#dbeafe', 400: '#60a5fa', 500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8', 950: '#1e3a8a' },
+                        iron: { 50: '#f8fafc', 100: '#f1f5f9', 500: '#64748b', 700: '#334155', 900: '#0f172a', 950: '#020617' }
+                    },
+                    keyframes: {
+                        float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-8px)' } },
+                        fadeUp: { '0%': { opacity: '0', transform: 'translateY(20px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+                        ping2: { '0%': { transform: 'scale(1)', opacity: '1' }, '75%,100%': { transform: 'scale(1.8)', opacity: '0' } }
+                    },
+                    animation: {
+                        float: 'float 5s ease-in-out infinite',
+                        fadeUp: 'fadeUp 0.5s ease forwards',
+                        ping2: 'ping2 1.5s cubic-bezier(0,0,0.2,1) infinite'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .font-heading {
+            font-family: 'Outfit', sans-serif;
+        }
+
+        ::-webkit-scrollbar {
+            width: 6px;
+            height: 6px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 99px;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.18);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+
+        .glass-dark {
+            background: rgba(15, 23, 42, 0.65);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+
+        .glass-hero {
+            background: rgba(15, 23, 42, 0.55);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            box-shadow: 0 40px 80px rgba(15, 23, 42, 0.25);
+        }
+
+        /* Enhanced style utility override */
+        .hero-bg {
+        background-image: linear-gradient(180deg, rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.45)),  url('assets/images/hero1.png');
+        background-size: cover;
+        background-position: center 43%;
+        background-repeat: no-repeat;
+        }
+
+        .blue-glow {
+            box-shadow: 0 0 40px rgba(59, 130, 246, 0.25);
+        }
+
+        .cart-badge {
+            animation: ping2 1.5s cubic-bezier(0, 0, 0.2, 1) infinite;
+        }
+
+        .cart-item-enter {
+            animation: fadeUp 0.25s ease forwards;
+        }
+
+        select option {
+            background: #1e293b;
+            color: #fff;
+        }
+
+        .active-tab {
+            border-bottom: 2px solid #3b82f6;
+            color: #3b82f6;
+        }
+
+        .active-auth-tab {
+            background: #2563eb;
+            color: #fff;
+            box-shadow: 0 6px 16px rgba(37, 99, 235, 0.25);
+        }
+
+        .filter-active {
+            background: #3b82f6;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body class="bg-iron-50 text-iron-900 font-sans antialiased">
+
+    <!-- ===== ANNOUNCEMENT STRIP ===== -->
+    <div class="bg-brand-600 text-white text-center text-[11px] font-semibold py-2 px-4 tracking-wide">
+        🎉 Get ₹30 off on your first doorstep pickup! Use code <span
+            class="bg-white/20 px-2 py-0.5 rounded font-bold">IRON30</span>
+    </div>
+
+    <!-- ===== HEADER / NAVBAR ===== --><header id="main-header" class="bg-white/80 backdrop-blur-md sticky top-0 z-50 border-b border-slate-200/80 shadow-sm transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 gap-4">
+
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-2.5 flex-shrink-0 group">
+                    <div
+                        class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform">
+                        <i data-lucide="shirt" class="w-5 h-5 text-white"></i>
+                    </div>
+                    <div class="leading-none">
+                        <span class="font-heading text-xl font-black text-iron-900 tracking-tight">Iron<span
+                                class="text-brand-500">Now</span></span>
+                        <p class="text-[9px] text-iron-500 font-semibold tracking-widest uppercase -mt-0.5">Bengaluru
+                        </p>
+                    </div>
+                </a>
+
+                <!-- Location pill (desktop) -->
+                <button id="header-location-btn" title="Use current location"
+                    class="hidden md:flex items-center gap-2 text-xs font-semibold text-iron-700 bg-iron-100 hover:bg-iron-200 border border-iron-200 rounded-full px-3.5 py-2 transition-colors max-w-[220px] truncate">
+                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-500 flex-shrink-0"></i>
+                    <span id="header-location-text" class="truncate">Select your location</span>
+                    <i data-lucide="chevron-down" class="w-3.5 h-3.5 text-iron-400 flex-shrink-0"></i>
+                </button>
+
+                <!-- Nav links -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-iron-600">
+                    <a href="#discover" class="hover:text-brand-500 transition-colors">Discover</a>
+                    <a href="#book-ironing" class="hover:text-brand-500 transition-colors">Book Ironing</a>
+                    <a href="#featured-shops" class="hover:text-brand-500 transition-colors">Local Dhobis</a>
+                    <a href="#how-it-works" class="hover:text-brand-500 transition-colors">How It Works</a>
+                    <a href="#contact" class="hover:text-brand-500 transition-colors">Contact</a>
+                </nav>
+
+                <!-- Right Actions -->
+                <div class="flex items-center gap-2.5">
+                    <button id="btn-fullscreen" type="button" title="Enter fullscreen"
+                        class="p-2 rounded-xl bg-brand-50 hover:bg-brand-100 text-brand-600 transition-colors"
+                        aria-label="Toggle fullscreen">
+                        <i id="fullscreen-icon" data-lucide="maximize-2" class="w-5 h-5"></i>
+                    </button>
+                    <!-- Cart -->
+                    <button id="btn-cart-open"
+                        class="relative p-2 rounded-xl bg-brand-50 hover:bg-brand-100 text-brand-600 transition-colors">
+                        <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                        <span id="cart-count-badge"
+                            class="hidden absolute -top-1.5 -right-1.5 bg-brand-500 text-white text-[10px] font-black w-5 h-5 rounded-full flex items-center justify-center shadow">0</span>
+                    </button>
+                    <div id="auth-container" class="relative hidden sm:block">
+                        <button id="btn-login"
+                            class="flex items-center gap-1.5 text-sm font-semibold text-iron-700 hover:text-brand-500 px-3 py-1.5 transition-colors">
+                            <span id="btn-login-label">Sign In</span>
+                            <i data-lucide="chevron-down" id="btn-login-chevron" class="w-3.5 h-3.5 hidden"></i>
+                        </button>
+                        <div id="auth-dropdown"
+                            class="hidden absolute right-0 mt-1 w-40 bg-white rounded-xl shadow-xl border border-iron-100 py-1.5 z-50">
+                            <button id="btn-logout"
+                                class="w-full text-left px-4 py-2 text-sm font-semibold text-red-600 hover:bg-iron-50 flex items-center gap-2">
+                                <i data-lucide="log-out" class="w-3.5 h-3.5"></i> Logout
+                            </button>
+                        </div>
+                    </div>
+                    <a href="#book-ironing"
+                        class="bg-brand-500 hover:bg-brand-600 text-white font-bold text-xs px-5 py-2.5 rounded-full shadow-md shadow-brand-500/20 hover:-translate-y-0.5 transition-all">Book
+                        Now</a>
+                    <button id="mobile-menu-btn" class="p-2 rounded-xl hover:bg-iron-100 text-iron-700 lg:hidden">
+                        <i data-lucide="menu" class="w-5 h-5"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer -->
+        <div id="mobile-drawer" class="fixed inset-0 z-50 translate-x-full transition-transform duration-300 lg:hidden">
+            <div id="drawer-backdrop"
+                class="absolute inset-0 bg-iron-900/40 backdrop-blur-sm opacity-0 transition-opacity duration-300">
+            </div>
+            <div
+                class="absolute right-0 top-0 bottom-0 w-72 bg-white shadow-2xl flex flex-col justify-between p-6 z-10">
+                <div>
+                    <div class="flex items-center justify-between pb-4 border-b border-iron-100">
+                        <span class="font-heading text-lg font-black text-iron-900">Iron<span
+                                class="text-brand-500">Now</span></span>
+                        <button id="mobile-close-btn" class="p-1.5 rounded-lg hover:bg-iron-100 text-iron-500"><i
+                                data-lucide="x" class="w-5 h-5"></i></button>
+                    </div>
+                    <nav class="flex flex-col gap-4 mt-6 text-sm font-semibold text-iron-700">
+                        <a href="#discover"
+                            class="mobile-nav-link py-1 hover:text-brand-500 flex items-center gap-2.5"><i
+                                data-lucide="compass" class="w-4 h-4 text-iron-400"></i>Discover</a>
+                        <a href="#book-ironing"
+                            class="mobile-nav-link py-1 hover:text-brand-500 flex items-center gap-2.5"><i
+                                data-lucide="shirt" class="w-4 h-4 text-iron-400"></i>Book Ironing</a>
+                        <a href="#featured-shops"
+                            class="mobile-nav-link py-1 hover:text-brand-500 flex items-center gap-2.5"><i
+                                data-lucide="store" class="w-4 h-4 text-iron-400"></i>Local Dhobis</a>
+                        <a href="#how-it-works"
+                            class="mobile-nav-link py-1 hover:text-brand-500 flex items-center gap-2.5"><i
+                                data-lucide="info" class="w-4 h-4 text-iron-400"></i>How It Works</a>
+                        <a href="#reviews"
+                            class="mobile-nav-link py-1 hover:text-brand-500 flex items-center gap-2.5"><i
+                                data-lucide="star" class="w-4 h-4 text-iron-400"></i>Reviews</a>
+                        <a href="#contact"
+                            class="mobile-nav-link py-1 hover:text-brand-500 flex items-center gap-2.5"><i
+                                data-lucide="phone" class="w-4 h-4 text-iron-400"></i>Contact</a>
+                    </nav>
+                </div>
+                <div class="flex flex-col gap-3 border-t border-iron-100 pt-4">
+                    <button id="btn-login-mobile"
+                        class="w-full py-2.5 text-center text-iron-700 font-semibold border border-iron-200 rounded-xl hover:bg-iron-50">Sign
+                        In</button>
+                    <a href="#book-ironing"
+                        class="mobile-nav-link w-full py-2.5 text-center text-white font-bold bg-brand-500 rounded-xl shadow">Book
+                        Ironing Now</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO SECTION (Swiggy-style) ===== -->
+    <section class="relative overflow-visible hero-bg py-16">
+        <div class="absolute inset-0 bg-slate-950/40"></div>
+        <div class="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-0">
+            <!-- Page title -->
+            <div class="text-center mb-10">
+               <h1 class="font-heading text-4xl sm:text-5xl lg:text-6xl font-black text-white leading-tight tracking-tight drop-shadow">
+                Freshly Ironed Clothes,
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 via-cyan-300 to-teal-200">Delivered To Your Doorstep.</span>
+                </h1>
+                <p class="text-white/75 text-base sm:text-lg mt-5 max-w-2xl mx-auto">
+                    Book trusted local ironing professionals in seconds. Pickup, ironing and doorstep delivery — all managed from one platform.
+                </p>
+            </div>
+
+            <!-- ── TWO PREMIUM ACTION CARDS ── -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5 max-w-3xl mx-auto mt-10 pb-0">
+
+                <!-- Card 1: Book Doorstep Ironing -->
+                <a href="#book-ironing"
+                    class="group relative bg-white border border-slate-200 rounded-[2rem] overflow-hidden flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-5 shadow-xl shadow-slate-900/5 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                    <div class="flex-1 relative z-10">
+                        <p class="font-heading text-2xl sm:text-3xl font-black text-iron-900 leading-tight uppercase tracking-tight">
+                            Book Doorstep<br>Ironing
+                        </p>
+                        <p class="text-iron-500 text-xs font-semibold uppercase tracking-[0.25em] mt-3">Pickup from your home</p>
+                        <span
+                            class="inline-flex items-center mt-4 bg-slate-50 text-slate-700 text-[11px] font-semibold px-3 py-2 rounded-full shadow-sm gap-2 border border-slate-200">
+                            <i data-lucide="tag" class="w-3 h-3 text-slate-500"></i> UPTO ₹30 OFF
+                        </span>
+                    </div>
+                    <div class="flex items-center justify-center sm:justify-end w-full sm:w-[96px] px-2">
+                        <div class="w-20 h-20 rounded-3xl bg-sky-50 flex items-center justify-center text-[52px] leading-none select-none group-hover:scale-105 transition-transform duration-300 text-sky-600 shadow-[0_24px_60px_-28px_rgba(15,23,42,0.18)]">🧺</div>
+                    </div>
+                </a>
+
+                <!-- Card 2: Browse Local Vendors -->
+                <a href="#featured-shops"
+                    class="group relative bg-white border border-slate-200 rounded-[2rem] overflow-hidden flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-5 shadow-xl shadow-slate-900/5 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                    <div class="flex-1 relative z-10">
+                        <p class="font-heading text-2xl sm:text-3xl font-black text-iron-900 leading-tight uppercase tracking-tight">
+                            Browse Local<br>Vendors
+                        </p>
+                        <p class="text-iron-500 text-xs font-semibold uppercase tracking-[0.25em] mt-3">Verified Dhobis Near You</p>
+                        <span
+                            class="inline-flex items-center mt-4 bg-slate-50 text-slate-700 text-[11px] font-semibold px-3 py-2 rounded-full shadow-sm gap-2 border border-slate-200">
+                            <i data-lucide="map-pin" class="w-3 h-3 text-slate-500"></i> 30+ SHOPS LIVE
+                        </span>
+                    </div>
+                    <div class="flex items-center justify-center sm:justify-end w-full sm:w-[96px] px-2">
+                        <div class="w-20 h-20 rounded-3xl bg-sky-50 flex items-center justify-center text-[52px] leading-none select-none group-hover:scale-105 transition-transform duration-300 text-sky-600 shadow-[0_24px_60px_-28px_rgba(15,23,42,0.18)]">👔</div>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+    <!-- Section transition spacer -->
+    <div class="h-6 bg-iron-50"></div>
+
+    <!-- ===== DISCOVER SECTION ===== -->
+    <section id="discover" class="py-12 bg-iron-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between mb-7">
+                <div>
+                    <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-iron-900">Discover Best Ironing
+                        Near You</h2>
+                    <p class="text-iron-500 text-sm mt-1">Trusted services across Bengaluru's top localities</p>
+                </div>
+            </div>
+
+            <!-- Category pills -->
+            <div class="flex gap-3 overflow-x-auto no-scrollbar pb-4 mb-8">
+                <button
+                    class="discover-cat flex-shrink-0 flex flex-col items-center gap-1.5 bg-brand-500 text-white rounded-2xl px-5 py-3.5 shadow-md shadow-brand-500/20 transition-all min-w-[80px]"
+                    data-cat="all">
+                    <i data-lucide="grid-3x3" class="w-5 h-5"></i>
+                    <span class="text-[11px] font-bold">All</span>
+                </button>
+                <button
+                    class="discover-cat flex-shrink-0 flex flex-col items-center gap-1.5 bg-white border border-iron-200 text-iron-700 rounded-2xl px-5 py-3.5 hover:border-brand-400 hover:text-brand-500 transition-all min-w-[80px]"
+                    data-cat="steam">
+                    <i data-lucide="wind" class="w-5 h-5"></i>
+                    <span class="text-[11px] font-bold">Steam Press</span>
+                </button>
+                <button
+                    class="discover-cat flex-shrink-0 flex flex-col items-center gap-1.5 bg-white border border-iron-200 text-iron-700 rounded-2xl px-5 py-3.5 hover:border-brand-400 hover:text-brand-500 transition-all min-w-[80px]"
+                    data-cat="coal">
+                    <i data-lucide="flame" class="w-5 h-5"></i>
+                    <span class="text-[11px] font-bold">Coal Iron</span>
+                </button>
+                <button
+                    class="discover-cat flex-shrink-0 flex flex-col items-center gap-1.5 bg-white border border-iron-200 text-iron-700 rounded-2xl px-5 py-3.5 hover:border-brand-400 hover:text-brand-500 transition-all min-w-[80px]"
+                    data-cat="express">
+                    <i data-lucide="zap" class="w-5 h-5"></i>
+                    <span class="text-[11px] font-bold">Express</span>
+                </button>
+                <button
+                    class="discover-cat flex-shrink-0 flex flex-col items-center gap-1.5 bg-white border border-iron-200 text-iron-700 rounded-2xl px-5 py-3.5 hover:border-brand-400 hover:text-brand-500 transition-all min-w-[80px]"
+                    data-cat="silk">
+                    <i data-lucide="sparkles" class="w-5 h-5"></i>
+                    <span class="text-[11px] font-bold">Silk Care</span>
+                </button>
+                <button
+                    class="discover-cat flex-shrink-0 flex flex-col items-center gap-1.5 bg-white border border-iron-200 text-iron-700 rounded-2xl px-5 py-3.5 hover:border-brand-400 hover:text-brand-500 transition-all min-w-[80px]"
+                    data-cat="starch">
+                    <i data-lucide="layers" class="w-5 h-5"></i>
+                    <span class="text-[11px] font-bold">Starch</span>
+                </button>
+                <button
+                    class="discover-cat flex-shrink-0 flex flex-col items-center gap-1.5 bg-white border border-iron-200 text-iron-700 rounded-2xl px-5 py-3.5 hover:border-brand-400 hover:text-brand-500 transition-all min-w-[80px]"
+                    data-cat="doorstep">
+                    <i data-lucide="home" class="w-5 h-5"></i>
+                    <span class="text-[11px] font-bold">Doorstep</span>
+                </button>
+            </div>
+
+            <!-- Discover cards grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- Card 1 -->
+                <div class="discover-card bg-white rounded-2xl overflow-hidden border border-iron-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all group cursor-pointer"
+                    data-cats="all steam express">
+                    <div class="h-36 bg-gradient-to-br from-sky-400 via-sky-500 to-blue-600 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i data-lucide="wind" class="w-14 h-14 text-white/30"></i>
+                        </div>
+                        <span
+                            class="absolute top-3 left-3 bg-white text-brand-600 text-[10px] font-black px-2.5 py-0.5 rounded-full shadow">⚡
+                            Express</span>
+                        <span
+                            class="absolute bottom-3 right-3 bg-iron-900/70 text-white text-[10px] font-bold px-2 py-0.5 rounded disc-distance"
+                            data-lat="12.971899" data-lon="77.641151">~km</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-heading font-bold text-iron-900">Steam Press Hub</h3>
+                        <p class="text-iron-500 text-[11px] font-semibold uppercase mt-0.5">Indiranagar</p>
+                        <div class="flex items-center justify-between mt-3">
+                            <div class="flex items-center gap-1 text-brand-500"><i data-lucide="star"
+                                    class="w-3.5 h-3.5 fill-current"></i><span
+                                    class="text-xs font-bold text-iron-800">4.9</span><span
+                                    class="text-[10px] text-iron-400">(240)</span></div>
+                            <span class="text-xs font-bold text-brand-600">From ₹10</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="discover-card bg-white rounded-2xl overflow-hidden border border-iron-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all group cursor-pointer"
+                    data-cats="all coal">
+                    <div class="h-36 bg-gradient-to-br from-sky-500 to-blue-600 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i data-lucide="flame" class="w-14 h-14 text-white/30"></i>
+                        </div>
+                        <span
+                            class="absolute top-3 left-3 bg-white text-brand-600 text-[10px] font-black px-2.5 py-0.5 rounded-full shadow">🔥
+                            Traditional</span>
+                        <span
+                            class="absolute bottom-3 right-3 bg-iron-900/70 text-white text-[10px] font-bold px-2 py-0.5 rounded disc-distance"
+                            data-lat="12.935192" data-lon="77.624480">~km</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-heading font-bold text-iron-900">Coal Press Masters</h3>
+                        <p class="text-iron-500 text-[11px] font-semibold uppercase mt-0.5">Koramangala</p>
+                        <div class="flex items-center justify-between mt-3">
+                            <div class="flex items-center gap-1 text-brand-500"><i data-lucide="star"
+                                    class="w-3.5 h-3.5 fill-current"></i><span
+                                    class="text-xs font-bold text-iron-800">4.8</span><span
+                                    class="text-[10px] text-iron-400">(180)</span></div>
+                            <span class="text-xs font-bold text-brand-600">From ₹8</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="discover-card bg-white rounded-2xl overflow-hidden border border-iron-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all group cursor-pointer"
+                    data-cats="all silk starch">
+                    <div class="h-36 bg-gradient-to-br from-violet-500 to-purple-700 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i data-lucide="sparkles" class="w-14 h-14 text-white/30"></i>
+                        </div>
+                        <span
+                            class="absolute top-3 left-3 bg-white text-violet-700 text-[10px] font-black px-2.5 py-0.5 rounded-full shadow">✨
+                            Premium</span>
+                        <span
+                            class="absolute bottom-3 right-3 bg-iron-900/70 text-white text-[10px] font-bold px-2 py-0.5 rounded disc-distance"
+                            data-lat="12.969818" data-lon="77.749969">~km</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-heading font-bold text-iron-900">Boutique Silk Care</h3>
+                        <p class="text-iron-500 text-[11px] font-semibold uppercase mt-0.5">Whitefield</p>
+                        <div class="flex items-center justify-between mt-3">
+                            <div class="flex items-center gap-1 text-brand-500"><i data-lucide="star"
+                                    class="w-3.5 h-3.5 fill-current"></i><span
+                                    class="text-xs font-bold text-iron-800">4.9</span><span
+                                    class="text-[10px] text-iron-400">(310)</span></div>
+                            <span class="text-xs font-bold text-brand-600">From ₹30</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="discover-card bg-white rounded-2xl overflow-hidden border border-iron-100 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all group cursor-pointer"
+                    data-cats="all doorstep express steam">
+                    <div class="h-36 bg-gradient-to-br from-emerald-500 to-teal-600 relative overflow-hidden">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <i data-lucide="home" class="w-14 h-14 text-white/30"></i>
+                        </div>
+                        <span
+                            class="absolute top-3 left-3 bg-white text-emerald-700 text-[10px] font-black px-2.5 py-0.5 rounded-full shadow">🏠
+                            Doorstep</span>
+                        <span
+                            class="absolute bottom-3 right-3 bg-iron-900/70 text-white text-[10px] font-bold px-2 py-0.5 rounded disc-distance"
+                            data-lat="12.910078" data-lon="77.645027">~km</span>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-heading font-bold text-iron-900">Anand Steam Hub</h3>
+                        <p class="text-iron-500 text-[11px] font-semibold uppercase mt-0.5">HSR Layout</p>
+                        <div class="flex items-center justify-between mt-3">
+                            <div class="flex items-center gap-1 text-brand-500"><i data-lucide="star"
+                                    class="w-3.5 h-3.5 fill-current"></i><span
+                                    class="text-xs font-bold text-iron-800">4.6</span><span
+                                    class="text-[10px] text-iron-400">(95)</span></div>
+                            <span class="text-xs font-bold text-brand-600">From ₹12</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BOOK DOORSTEP IRONING / CART SECTION ===== -->
+    <section id="book-ironing" class="py-14 bg-white border-t border-iron-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-10">
+                <span
+                    class="text-[10px] font-bold uppercase tracking-widest text-brand-500 bg-brand-50 px-3 py-1 rounded-full">Doorstep
+                    Pickup</span>
+                <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-iron-900 mt-3">Book Your Ironing</h2>
+                <p class="text-iron-500 text-sm mt-2">Add garments to your basket • We pick up, press & return</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+                <!-- Garment Selector (Left / Main) -->
+                <div class="lg:col-span-2 space-y-5">
+
+                    <!-- Address Row -->
+                    <div class="bg-iron-50 rounded-2xl p-5 border border-iron-100 space-y-3">
+                        <h3 class="font-heading font-bold text-iron-800 text-sm flex items-center gap-2"><i
+                                data-lucide="map-pin" class="w-4 h-4 text-brand-500"></i> Pickup Address</h3>
+                        <div class="flex flex-col sm:flex-row gap-2.5">
+                            <input id="cart-address" type="text" placeholder="Enter your full address in Bengaluru…"
+                                class="flex-1 border border-iron-200 focus:border-brand-500 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/20 transition-all bg-white">
+                            <button id="btn-cart-locate"
+                                class="flex items-center justify-center gap-1.5 bg-brand-50 hover:bg-brand-100 border border-brand-200 text-brand-600 font-semibold text-xs px-4 py-3 rounded-xl transition-all flex-shrink-0">
+                                <i data-lucide="crosshair" class="w-4 h-4"></i> Use Location
+                            </button>
+                        </div>
+                        <p id="weather-status" class="text-sm text-slate-500 mt-3">Weather status will appear here once your location is detected.</p>
+                    </div>
+
+                    <!-- Garment Menu -->
+                    <div class="bg-iron-50 rounded-2xl border border-iron-100 overflow-hidden">
+                        <div class="px-5 py-4 border-b border-iron-100 flex items-center justify-between">
+                            <h3 class="font-heading font-bold text-iron-800 text-sm flex items-center gap-2"><i
+                                    data-lucide="shirt" class="w-4 h-4 text-brand-500"></i> Select Garments</h3>
+                            <span class="text-[10px] text-iron-400 font-semibold">Min. order ₹50</span>
+                        </div>
+
+                        <div class="divide-y divide-iron-100">
+                            <!-- Garment rows -->
+                            <div class="garment-row flex items-center justify-between p-4 bg-white hover:bg-iron-50 transition-colors"
+                                data-id="shirt" data-name="Shirt / T-shirt" data-price="10">
+                                <div class="flex items-center gap-3">
+                                    <div
+                                        class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <span class="text-xl">👔</span>
+                                    </div>
+                                    <div>
+                                        <p class="font-semibold text-sm text-iron-900">Shirt / T-shirt</p>
+                                        <p class="text-[11px] text-iron-500">Steam press • Any fabric</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <span class="font-bold text-brand-600 text-sm">₹10</span>
+                                    <div class="flex items-center gap-1.5 border border-iron-200 rounded-xl bg-white">
+                                        <button
+                                            class="qty-btn minus w-8 h-8 flex items-center justify-center text-iron-500 hover:text-brand-600 transition-colors rounded-xl disabled:opacity-30"
+                                            data-id="shirt">−</button>
+                                        <span class="qty-val w-6 text-center text-sm font-bold text-iron-900"
+                                            data-id="shirt">0</span>
+                                        <button
+                                            class="qty-btn plus w-8 h-8 flex items-center justify-center text-iron-500 hover:text-brand-600 transition-colors rounded-xl"
+                                            data-id="shirt">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="garment-row flex items-center justify-between p-4 bg-white hover:bg-iron-50 transition-colors"
+                                data-id="pant" data-name="Trouser / Pant" data-price="12">
+                                <div class="flex items-center gap-3">
+                                    <div
+                                        class="w-12 h-12 bg-indigo-50 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <span class="text-xl">👖</span></div>
+                                    <div>
+                                        <p class="font-semibold text-sm text-iron-900">Trouser / Pant</p>
+                                        <p class="text-[11px] text-iron-500">Crease press • Formal & casual</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <span class="font-bold text-brand-600 text-sm">₹12</span>
+                                    <div class="flex items-center gap-1.5 border border-iron-200 rounded-xl bg-white">
+                                        <button
+                                            class="qty-btn minus w-8 h-8 flex items-center justify-center text-iron-500 hover:text-brand-600 transition-colors rounded-xl"
+                                            data-id="pant">−</button>
+                                        <span class="qty-val w-6 text-center text-sm font-bold text-iron-900"
+                                            data-id="pant">0</span>
+                                        <button
+                                            class="qty-btn plus w-8 h-8 flex items-center justify-center text-iron-500 hover:text-brand-600 transition-colors rounded-xl"
+                                            data-id="pant">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="garment-row flex items-center justify-between p-4 bg-white hover:bg-iron-50 transition-colors"
+                                data-id="kurta" data-name="Kurta / Salwar" data-price="25">
+                                <div class="flex items-center gap-3">
+                                    <div
+                                        class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <span class="text-xl">🥻</span></div>
+                                    <div>
+                                        <p class="font-semibold text-sm text-iron-900">Kurta / Salwar</p>
+                                        <p class="text-[11px] text-iron-500">Cotton & blended fabrics</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <span class="font-bold text-brand-600 text-sm">₹25</span>
+                                    <div class="flex items-center gap-1.5 border border-iron-200 rounded-xl bg-white">
+                                        <button
+                                            class="qty-btn minus w-8 h-8 flex items-center justify-center text-iron-500 hover:text-brand-600 transition-colors rounded-xl"
+                                            data-id="kurta">−</button>
+                                        <span class="qty-val w-6 text-center text-sm font-bold text-iron-900"
+                                            data-id="kurta">0</span>
+                                        <button
+                                            class="qty-btn plus w-8 h-8 flex items-center justify-center text-iron-500 hover:text-brand-600 transition-colors rounded-xl"
+                                            data-id="kurta">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="garment-row flex items-center justify-between p-4 bg-white hover:bg-iron-50 transition-colors"
+                                data-id="saree" data-name="Saree / Dupatta" data-price="25">
+                                <div class="flex items-center gap-3">
+                                    <div
+                                        class="w-12 h-12 bg-pink-50 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <span class="text-xl">🪭</span></div>
+                                    <div>
+                                        <p class="font-semibold text-sm text-iron-900">Saree / Dupatta</p>
+                                        <p class="text-[11px] text-iron-500">Gentle steam press</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <span class="font-bold text-brand-600 text-sm">₹25</span>
+                                    <div class="flex items-center gap-1.5 border border-iron-200 rounded-xl bg-white">
+                                        <button
+                                            class="qty-btn minus w-8 h-8 flex items-center justify-center text-iron-500 hover:text-brand-600 transition-colors rounded-xl"
+                                            data-id="saree">−</button>
+                                        <span class="qty-val w-6 text-center text-sm font-bold text-iron-900"
+                                            data-id="saree">0</span>
+                                        <button
+                                            class="qty-btn plus w-8 h-8 flex items-center justify-center text-iron-500 hover:text-brand-600 transition-colors rounded-xl"
+                                            data-id="saree">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="garment-row flex items-center justify-between p-4 bg-white hover:bg-iron-50 transition-colors"
+                                data-id="blazer" data-name="Blazer / Suit" data-price="60">
+                                <div class="flex items-center gap-3">
+                                    <div
+                                        class="w-12 h-12 bg-slate-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <span class="text-xl">🧥</span></div>
+                                    <div>
+                                        <p class="font-semibold text-sm text-iron-900">Blazer / Suit</p>
+                                        <p class="text-[11px] text-iron-500">Professional press • Lapel care</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <span class="font-bold text-brand-600 text-sm">₹60</span>
+                                    <div class="flex items-center gap-1.5 border border-iron-200 rounded-xl bg-white">
+                                        <button
+                                            class="qty-btn minus w-8 h-8 flex items-center justify-center text-iron-500 hover:text-brand-600 transition-colors rounded-xl"
+                                            data-id="blazer">−</button>
+                                        <span class="qty-val w-6 text-center text-sm font-bold text-iron-900"
+                                            data-id="blazer">0</span>
+                                        <button
+                                            class="qty-btn plus w-8 h-8 flex items-center justify-center text-iron-500 hover:text-brand-600 transition-colors rounded-xl"
+                                            data-id="blazer">+</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="garment-row flex items-center justify-between p-4 bg-white hover:bg-iron-50 transition-colors"
+                                data-id="silk" data-name="Silk / Delicate Fabric" data-price="50">
+                                <div class="flex items-center gap-3">
+                                    <div
+                                        class="w-12 h-12 bg-violet-50 rounded-xl flex items-center justify-center flex-shrink-0">
+                                        <span class="text-xl">✨</span></div>
+                                    <div>
+                                        <p class="font-semibold text-sm text-iron-900">Silk / Delicate Fabric</p>
+                                        <p class="text-[11px] text-iron-500">Low-heat expert press</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3">
+                                    <span class="font-bold text-brand-600 text-sm">₹50</span>
+                                    <div class="flex items-center gap-1.5 border border-iron-200 rounded-xl bg-white">
+                                        <button
+                                            class="qty-btn minus w-8 h-8 flex items-center justify-center text-iron-500 hover:text-brand-600 transition-colors rounded-xl"
+                                            data-id="silk">−</button>
+                                        <span class="qty-val w-6 text-center text-sm font-bold text-iron-900"
+                                            data-id="silk">0</span>
+                                        <button
+                                            class="qty-btn plus w-8 h-8 flex items-center justify-center text-iron-500 hover:text-brand-600 transition-colors rounded-xl"
+                                            data-id="silk">+</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Add-on options -->
+                    <div class="bg-iron-50 rounded-2xl border border-iron-100 p-5">
+                        <h3 class="font-heading font-bold text-iron-800 text-sm mb-3 flex items-center gap-2"><i
+                                data-lucide="plus-circle" class="w-4 h-4 text-brand-500"></i> Add-ons</h3>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <label
+                                class="flex items-center gap-3 cursor-pointer p-3 bg-white rounded-xl border border-iron-100 hover:border-brand-300 transition-colors">
+                                <input type="checkbox" id="addon-starch" class="w-4 h-4 accent-brand-500 rounded">
+                                <div>
+                                    <p class="text-sm font-semibold text-iron-800">Liquid Starch</p>
+                                    <p class="text-[11px] text-iron-400">+₹5 / item</p>
+                                </div>
+                            </label>
+                            <label
+                                class="flex items-center gap-3 cursor-pointer p-3 bg-white rounded-xl border border-iron-100 hover:border-brand-300 transition-colors">
+                                <input type="checkbox" id="addon-express" class="w-4 h-4 accent-brand-500 rounded">
+                                <div>
+                                    <p class="text-sm font-semibold text-iron-800">Express 4-Hour</p>
+                                    <p class="text-[11px] text-iron-400">+₹40 flat fee</p>
+                                </div>
+                            </label>
+                            <label
+                                class="flex items-center gap-3 cursor-pointer p-3 bg-white rounded-xl border border-iron-100 hover:border-brand-300 transition-colors">
+                                <input type="checkbox" id="addon-hanger" class="w-4 h-4 accent-brand-500 rounded">
+                                <div>
+                                    <p class="text-sm font-semibold text-iron-800">Hanger Delivery</p>
+                                    <p class="text-[11px] text-iron-400">+₹20 flat</p>
+                                </div>
+                            </label>
+                            <label
+                                class="flex items-center gap-3 cursor-pointer p-3 bg-white rounded-xl border border-iron-100 hover:border-brand-300 transition-colors">
+                                <input type="checkbox" id="addon-dustbag" class="w-4 h-4 accent-brand-500 rounded">
+                                <div>
+                                    <p class="text-sm font-semibold text-iron-800">Dust Cover Bag</p>
+                                    <p class="text-[11px] text-iron-400">+₹10 / item</p>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cart Summary (Right panel) -->
+                <div class="lg:col-span-1">
+                    <div id="cart-panel"
+                        class="bg-white rounded-2xl border border-iron-200 shadow-lg sticky top-20 overflow-hidden">
+                        <div class="px-5 py-4 bg-iron-900 text-white">
+                            <div class="flex items-center justify-between">
+                                <h3 class="font-heading font-bold flex items-center gap-2"><i
+                                        data-lucide="shopping-cart" class="w-4 h-4 text-brand-400"></i> Your Cart</h3>
+                                <span id="cart-item-count" class="text-xs text-iron-400">0 items</span>
+                            </div>
+                        </div>
+
+                        <!-- Empty state -->
+                        <div id="cart-empty-state" class="p-8 text-center space-y-3">
+                            <div class="text-4xl">🛒</div>
+                            <p class="text-sm font-semibold text-iron-700">Your cart is empty</p>
+                            <p class="text-xs text-iron-400">Add garments using the + button</p>
+                        </div>
+
+                        <!-- Cart items list -->
+                        <div id="cart-items-list" class="hidden divide-y divide-iron-50 max-h-64 overflow-y-auto"></div>
+
+                        <!-- Cart totals -->
+                        <div id="cart-totals" class="hidden p-5 space-y-3 border-t border-iron-100">
+                            <div class="space-y-2 text-sm">
+                                <div class="flex justify-between text-iron-700"><span>Subtotal</span><span
+                                        id="cart-subtotal" class="font-semibold">₹0</span></div>
+                                <div id="addon-row-starch" class="hidden flex justify-between text-iron-500">
+                                    <span>Starch (+₹5/item)</span><span id="addon-starch-cost">₹0</span></div>
+                                <div id="addon-row-express" class="hidden flex justify-between text-iron-500">
+                                    <span>Express Fee</span><span>₹40</span></div>
+                                <div id="addon-row-hanger" class="hidden flex justify-between text-iron-500">
+                                    <span>Hanger Delivery</span><span>₹20</span></div>
+                                <div id="addon-row-dustbag" class="hidden flex justify-between text-iron-500"><span>Dust
+                                        Bags (+₹10/item)</span><span id="addon-dustbag-cost">₹0</span></div>
+                                <div
+                                    class="border-t border-iron-100 pt-2 flex justify-between font-bold text-iron-900 text-base">
+                                    <span>Total</span><span id="cart-total">₹0</span></div>
+                            </div>
+                            <div class="p-4 bg-iron-50 rounded-3xl border border-iron-100 space-y-3 text-sm">
+                                <div class="flex items-center justify-between gap-3">
+                                    <label for="cart-upload-input" class="block text-xs font-semibold text-iron-500">Upload clothing photos</label>
+                                    <button id="cart-upload-clear" type="button" class="text-[11px] font-semibold text-brand-600 hover:text-brand-700">Clear photos</button>
+                                </div>
+                                <input id="cart-upload-input" type="file" accept="image/*" multiple
+                                    class="w-full text-sm text-iron-700 file:mr-2 file:py-2 file:px-3 file:rounded-full file:border-0 file:text-xs file:font-semibold file:bg-brand-50 file:text-brand-700" />
+                                <p id="cart-upload-note" class="text-[10px] text-iron-400">Attach up to 5 photos to show cloth condition, stains, or special instructions.</p>
+                                <div id="cart-upload-list" class="text-xs text-iron-500 space-y-1">No photos selected yet.</div>
+                            </div>
+                            <button id="btn-checkout"
+                                class="w-full bg-brand-500 hover:bg-brand-600 text-white font-bold py-3.5 rounded-xl shadow-md shadow-brand-500/20 active:scale-[0.98] transition-all flex items-center justify-center gap-2">
+                                <i data-lucide="check-circle" class="w-4 h-4"></i> Schedule Pickup
+                            </button>
+                            <p class="text-[10px] text-center text-iron-400">Estimated return: 24 hours</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LOCAL DHOBIS / FEATURED SHOPS ===== -->
+    <section id="featured-shops" class="py-14 bg-iron-50 border-t border-iron-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+                <div>
+                    <span
+                        class="text-[10px] font-bold uppercase tracking-widest text-brand-500 bg-brand-50 px-3 py-1 rounded-full">Browse
+                        & Drop Off</span>
+                    <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-iron-900 mt-2">Verified Local
+                        Ironing Shops</h2>
+                    <p class="text-iron-500 text-sm mt-1">Real-time distances • Sorted by proximity</p>
+                </div>
+                <div class="flex gap-2">
+                    <button id="btn-shops-prev"
+                        class="p-2.5 bg-white border border-iron-200 rounded-full shadow-sm hover:border-brand-400 transition-colors"><i
+                            data-lucide="chevron-left" class="w-4 h-4 text-iron-600"></i></button>
+                    <button id="btn-shops-next"
+                        class="p-2.5 bg-white border border-iron-200 rounded-full shadow-sm hover:border-brand-400 transition-colors"><i
+                            data-lucide="chevron-right" class="w-4 h-4 text-iron-600"></i></button>
+                </div>
+            </div>
+
+            <!-- Filters -->
+            <div class="flex overflow-x-auto gap-2 no-scrollbar pb-4 mb-6">
+                <button
+                    class="shop-filter flex-shrink-0 px-4 py-2 bg-iron-900 text-white text-xs font-bold rounded-full"
+                    data-filter="all">All Shops</button>
+                <button
+                    class="shop-filter flex-shrink-0 px-4 py-2 bg-white text-iron-600 border border-iron-200 text-xs font-bold rounded-full hover:border-brand-400 transition-colors"
+                    data-filter="top-rated">Top Rated (4.8+)</button>
+                <button
+                    class="shop-filter flex-shrink-0 px-4 py-2 bg-white text-iron-600 border border-iron-200 text-xs font-bold rounded-full hover:border-brand-400 transition-colors"
+                    data-filter="closest">Closest First</button>
+                <button
+                    class="shop-filter flex-shrink-0 px-4 py-2 bg-white text-iron-600 border border-iron-200 text-xs font-bold rounded-full hover:border-brand-400 transition-colors"
+                    data-filter="express">Express Pressing</button>
+                <button
+                    class="shop-filter flex-shrink-0 px-4 py-2 bg-white text-iron-600 border border-iron-200 text-xs font-bold rounded-full hover:border-brand-400 transition-colors"
+                    data-filter="coal">Coal Press</button>
+            </div>
+
+            <!-- Shop Cards -->
+            <div id="shops-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+                <div class="shop-card bg-white border border-iron-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col"
+                    data-lat="12.971899" data-lon="77.641151" data-distance="0" data-top-rated="true"
+                    data-express="true" data-coal="false">
+                    <div class="relative h-40 overflow-hidden bg-slate-100">
+                        <img src="assets/images/1.png"
+                            alt="Rama Dhobi" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <span
+                            class="absolute top-3 left-3 bg-emerald-500 text-white text-[10px] font-black px-2 py-0.5 rounded-full">★
+                            4.9</span>
+                        <span
+                            class="absolute top-3 right-3 bg-white/90 text-iron-700 text-[10px] font-black px-2 py-0.5 rounded-full shop-distance">~km</span>
+                        <div class="absolute bottom-3 left-3 right-3">
+                            <p class="text-white font-heading font-bold text-base leading-tight">Rama Dhobi Services</p>
+                            <p class="text-white/70 text-[10px] font-semibold uppercase">Indiranagar</p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex-1 flex flex-col justify-between">
+                        <div class="flex flex-wrap gap-1 mb-3">
+                            <span
+                                class="text-[9px] font-bold uppercase bg-blue-50 text-blue-600 px-2 py-0.5 rounded-full">Steam
+                                Press</span>
+                            <span
+                                class="text-[9px] font-bold uppercase bg-blue-50 text-blue-600 px-2 py-0.5 rounded-full">Express</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <button
+                                class="btn-shop-details flex-1 text-[11px] font-bold text-white bg-iron-900 hover:bg-brand-500 px-3 py-2 rounded-xl transition-colors"
+                                data-shop-id="1">View Pricing</button>
+                            <button
+                                class="btn-shop-directions text-[11px] font-bold text-iron-600 bg-iron-100 px-3 py-2 rounded-xl flex items-center gap-1 hover:bg-iron-200 transition-colors"><i
+                                    data-lucide="navigation-2" class="w-3 h-3"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shop-card bg-white border border-iron-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col"
+                    data-lat="12.935192" data-lon="77.624480" data-distance="0" data-top-rated="true"
+                    data-express="true" data-coal="true">
+                    <div class="relative h-40 overflow-hidden bg-slate-100">
+                        <img src="assets/images/2.png"
+                            alt="Muniraju Coal Press" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <span
+                            class="absolute top-3 left-3 bg-emerald-500 text-white text-[10px] font-black px-2 py-0.5 rounded-full">★
+                            4.8</span>
+                        <span
+                            class="absolute top-3 right-3 bg-white/90 text-iron-700 text-[10px] font-black px-2 py-0.5 rounded-full shop-distance">~km</span>
+                        <div class="absolute bottom-3 left-3 right-3">
+                            <p class="text-white font-heading font-bold text-base leading-tight">Muniraju Coal Press</p>
+                            <p class="text-white/70 text-[10px] font-semibold uppercase">Koramangala</p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex-1 flex flex-col justify-between">
+                        <div class="flex flex-wrap gap-1 mb-3">
+                            <span
+                                class="text-[9px] font-bold uppercase bg-blue-50 text-blue-600 px-2 py-0.5 rounded-full">Coal
+                                Iron</span>
+                            <span
+                                class="text-[9px] font-bold uppercase bg-blue-50 text-blue-600 px-2 py-0.5 rounded-full">Traditional</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <button
+                                class="btn-shop-details flex-1 text-[11px] font-bold text-white bg-iron-900 hover:bg-brand-500 px-3 py-2 rounded-xl transition-colors"
+                                data-shop-id="2">View Pricing</button>
+                            <button
+                                class="btn-shop-directions text-[11px] font-bold text-iron-600 bg-iron-100 px-3 py-2 rounded-xl flex items-center gap-1 hover:bg-iron-200 transition-colors"><i
+                                    data-lucide="navigation-2" class="w-3 h-3"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shop-card bg-white border border-iron-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col"
+                    data-lat="12.910078" data-lon="77.645027" data-distance="0" data-top-rated="false"
+                    data-express="false" data-coal="false">
+                    <div class="relative h-40 overflow-hidden bg-slate-100">
+                        <img src="assets/images/3.png"
+                            alt="Anand Steam Hub" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <span
+                            class="absolute top-3 left-3 bg-brand-500 text-white text-[10px] font-black px-2 py-0.5 rounded-full">★
+                            4.6</span>
+                        <span
+                            class="absolute top-3 right-3 bg-white/90 text-iron-700 text-[10px] font-black px-2 py-0.5 rounded-full shop-distance">~km</span>
+                        <div class="absolute bottom-3 left-3 right-3">
+                            <p class="text-white font-heading font-bold text-base leading-tight">Anand Steam Hub</p>
+                            <p class="text-white/70 text-[10px] font-semibold uppercase">HSR Layout</p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex-1 flex flex-col justify-between">
+                        <div class="flex flex-wrap gap-1 mb-3">
+                            <span
+                                class="text-[9px] font-bold uppercase bg-blue-50 text-blue-600 px-2 py-0.5 rounded-full">Boiler
+                                Steam</span>
+                            <span
+                                class="text-[9px] font-bold uppercase bg-emerald-50 text-emerald-600 px-2 py-0.5 rounded-full">Quick
+                                Press</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <button
+                                class="btn-shop-details flex-1 text-[11px] font-bold text-white bg-iron-900 hover:bg-brand-500 px-3 py-2 rounded-xl transition-colors"
+                                data-shop-id="3">View Pricing</button>
+                            <button
+                                class="btn-shop-directions text-[11px] font-bold text-iron-600 bg-iron-100 px-3 py-2 rounded-xl flex items-center gap-1 hover:bg-iron-200 transition-colors"><i
+                                    data-lucide="navigation-2" class="w-3 h-3"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="shop-card bg-white border border-iron-100 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col"
+                    data-lat="12.969818" data-lon="77.749969" data-distance="0" data-top-rated="true"
+                    data-express="true" data-coal="false">
+                    <div class="relative h-40 overflow-hidden bg-slate-100">
+                        <img src="assets/images/4.png"
+                            alt="Krishna Boutique" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                        <span
+                            class="absolute top-3 left-3 bg-emerald-500 text-white text-[10px] font-black px-2 py-0.5 rounded-full">★
+                            4.9</span>
+                        <span
+                            class="absolute top-3 right-3 bg-white/90 text-iron-700 text-[10px] font-black px-2 py-0.5 rounded-full shop-distance">~km</span>
+                        <div class="absolute bottom-3 left-3 right-3">
+                            <p class="text-white font-heading font-bold text-base leading-tight">Krishna Boutique Press
+                            </p>
+                            <p class="text-white/70 text-[10px] font-semibold uppercase">Whitefield</p>
+                        </div>
+                    </div>
+                    <div class="p-4 flex-1 flex flex-col justify-between">
+                        <div class="flex flex-wrap gap-1 mb-3">
+                            <span
+                                class="text-[9px] font-bold uppercase bg-violet-50 text-violet-600 px-2 py-0.5 rounded-full">Silk
+                                Specialist</span>
+                            <span
+                                class="text-[9px] font-bold uppercase bg-blue-50 text-blue-600 px-2 py-0.5 rounded-full">Starch
+                                Press</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <button
+                                class="btn-shop-details flex-1 text-[11px] font-bold text-white bg-iron-900 hover:bg-brand-500 px-3 py-2 rounded-xl transition-colors"
+                                data-shop-id="4">View Pricing</button>
+                            <button
+                                class="btn-shop-directions text-[11px] font-bold text-iron-600 bg-iron-100 px-3 py-2 rounded-xl flex items-center gap-1 hover:bg-iron-200 transition-colors"><i
+                                    data-lucide="navigation-2" class="w-3 h-3"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE US ===== -->
+    <section id="why-choose-us" class="py-14 bg-white border-t border-iron-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-iron-900">Why Choose IronNow?</h2>
+                <p class="text-iron-500 text-sm mt-2 max-w-md mx-auto">Bengaluru's most trusted ironing aggregator since
+                    2017</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div
+                    class="text-center p-6 bg-brand-50 rounded-2xl hover:bg-brand-100 transition-colors border border-brand-100">
+                    <div
+                        class="w-14 h-14 bg-brand-500 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-brand-500/20">
+                        <i data-lucide="shield-check" class="w-7 h-7 text-white"></i></div>
+                    <h3 class="font-heading font-bold text-iron-900 mb-2">Verified Dhobis</h3>
+                    <p class="text-iron-500 text-xs leading-relaxed">Every partner dhobi is background checked, trained,
+                        and rated by real customers.</p>
+                </div>
+                <div
+                    class="text-center p-6 bg-blue-50 rounded-2xl hover:bg-blue-100 transition-colors border border-blue-100">
+                    <div
+                        class="w-14 h-14 bg-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-blue-500/20">
+                        <i data-lucide="clock" class="w-7 h-7 text-white"></i></div>
+                    <h3 class="font-heading font-bold text-iron-900 mb-2">4-Hour Express</h3>
+                    <p class="text-iron-500 text-xs leading-relaxed">Need it fast? Our express service returns your
+                        pressed garments in just 4 hours.</p>
+                </div>
+                <div
+                    class="text-center p-6 bg-emerald-50 rounded-2xl hover:bg-emerald-100 transition-colors border border-emerald-100">
+                    <div
+                        class="w-14 h-14 bg-emerald-600 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-emerald-500/20">
+                        <i data-lucide="indian-rupee" class="w-7 h-7 text-white"></i></div>
+                    <h3 class="font-heading font-bold text-iron-900 mb-2">Transparent Pricing</h3>
+                    <p class="text-iron-500 text-xs leading-relaxed">Flat per-item rates. No hidden fees, no surprises.
+                        Pay via UPI, card, or cash.</p>
+                </div>
+                <div
+                    class="text-center p-6 bg-violet-50 rounded-2xl hover:bg-violet-100 transition-colors border border-violet-100">
+                    <div
+                        class="w-14 h-14 bg-violet-600 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-violet-500/20">
+                        <i data-lucide="truck" class="w-7 h-7 text-white"></i></div>
+                    <h3 class="font-heading font-bold text-iron-900 mb-2">Doorstep Pickup</h3>
+                    <p class="text-iron-500 text-xs leading-relaxed">Scheduled pickup right from your home. Returned
+                        crease-free on hangers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section id="how-it-works" class="py-14 bg-iron-900 text-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="font-heading text-2xl sm:text-3xl font-extrabold">How IronNow Works</h2>
+                <p class="text-iron-400 text-sm mt-2">Four simple steps to crisp, fresh garments</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+                <!-- connector line -->
+                <div
+                    class="hidden lg:block absolute top-8 left-[14%] right-[14%] h-0.5 bg-gradient-to-r from-brand-500 via-brand-400 to-brand-500 opacity-30">
+                </div>
+
+                <div class="relative text-center space-y-3">
+                    <div
+                        class="w-16 h-16 bg-brand-500 rounded-2xl flex items-center justify-center mx-auto shadow-xl shadow-brand-500/30 relative z-10">
+                        <i data-lucide="map-pin" class="w-7 h-7 text-white"></i>
+                    </div>
+                    <span class="text-xs font-black text-brand-400 uppercase tracking-widest">Step 1</span>
+                    <h3 class="font-heading font-bold text-white">Set Your Location</h3>
+                    <p class="text-iron-400 text-xs leading-relaxed">Enter your area or use GPS to find dhobis and
+                        pricing near you.</p>
+                </div>
+
+                <div class="relative text-center space-y-3">
+                    <div
+                        class="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center mx-auto shadow-xl shadow-blue-500/30 relative z-10">
+                        <i data-lucide="shirt" class="w-7 h-7 text-white"></i>
+                    </div>
+                    <span class="text-xs font-black text-blue-400 uppercase tracking-widest">Step 2</span>
+                    <h3 class="font-heading font-bold text-white">Select Garments</h3>
+                    <p class="text-iron-400 text-xs leading-relaxed">Choose garments from our menu, add starch or
+                        express options.</p>
+                </div>
+
+                <div class="relative text-center space-y-3">
+                    <div
+                        class="w-16 h-16 bg-violet-600 rounded-2xl flex items-center justify-center mx-auto shadow-xl shadow-violet-500/30 relative z-10">
+                        <i data-lucide="package" class="w-7 h-7 text-white"></i>
+                    </div>
+                    <span class="text-xs font-black text-violet-400 uppercase tracking-widest">Step 3</span>
+                    <h3 class="font-heading font-bold text-white">We Pickup & Press</h3>
+                    <p class="text-iron-400 text-xs leading-relaxed">Our rider picks up your clothes, delivers them to
+                        the best local dhobi.</p>
+                </div>
+
+                <div class="relative text-center space-y-3">
+                    <div
+                        class="w-16 h-16 bg-emerald-600 rounded-2xl flex items-center justify-center mx-auto shadow-xl shadow-emerald-500/30 relative z-10">
+                        <i data-lucide="check-circle" class="w-7 h-7 text-white"></i>
+                    </div>
+                    <span class="text-xs font-black text-emerald-400 uppercase tracking-widest">Step 4</span>
+                    <h3 class="font-heading font-bold text-white">Delivered & Paid</h3>
+                    <p class="text-iron-400 text-xs leading-relaxed">Get crisp garments on hangers. Pay via UPI, card or
+                        cash on delivery.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section id="reviews" class="py-14 bg-iron-50 border-t border-iron-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-end justify-between mb-8">
+                <div>
+                    <h2 class="font-heading text-2xl sm:text-3xl font-extrabold text-iron-900">What Bengaluru Says</h2>
+                    <p class="text-iron-500 text-sm mt-1">Real reviews from real customers</p>
+                </div>
+                <div class="flex gap-2">
+                    <button id="btn-rev-prev"
+                        class="p-2.5 bg-white border border-iron-200 rounded-full shadow-sm hover:border-brand-400 transition-colors"><i
+                            data-lucide="chevron-left" class="w-4 h-4 text-iron-600"></i></button>
+                    <button id="btn-rev-next"
+                        class="p-2.5 bg-white border border-iron-200 rounded-full shadow-sm hover:border-brand-400 transition-colors"><i
+                            data-lucide="chevron-right" class="w-4 h-4 text-iron-600"></i></button>
+                </div>
+            </div>
+
+            <div id="reviews-container" class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="review-slide bg-white rounded-2xl p-6 border border-iron-100 shadow-sm space-y-4">
+                    <div class="flex gap-0.5 text-brand-500">★★★★★</div>
+                    <blockquote class="text-iron-600 text-sm italic leading-relaxed">"My sarees come back perfectly
+                        starched and folded every time. IronNow has made my life so much easier — the pickup is always
+                        on time!"</blockquote>
+                    <div class="flex items-center gap-3 border-t border-iron-50 pt-4">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=80"
+                            alt="Priya" class="w-9 h-9 rounded-full object-cover border-2 border-brand-200">
+                        <div>
+                            <p class="font-bold text-xs text-iron-900">Priya Sharma</p>
+                            <p class="text-[10px] text-iron-400 font-semibold">Indiranagar, Bengaluru</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-slide bg-white rounded-2xl p-6 border border-iron-100 shadow-sm space-y-4">
+                    <div class="flex gap-0.5 text-brand-500">★★★★★</div>
+                    <blockquote class="text-iron-600 text-sm italic leading-relaxed">"The coal press at Muniraju's gives
+                        my formals a crispness that electric irons can't. IronNow helped me find them, and the UPI
+                        payment is seamless!"</blockquote>
+                    <div class="flex items-center gap-3 border-t border-iron-50 pt-4">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=80&q=80"
+                            alt="Karthik" class="w-9 h-9 rounded-full object-cover border-2 border-brand-200">
+                        <div>
+                            <p class="font-bold text-xs text-iron-900">Karthik Raja</p>
+                            <p class="text-[10px] text-iron-400 font-semibold">HSR Layout, Bengaluru</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-slide bg-white rounded-2xl p-6 border border-iron-100 shadow-sm space-y-4">
+                    <div class="flex gap-0.5 text-brand-500">★★★★☆</div>
+                    <blockquote class="text-iron-600 text-sm italic leading-relaxed">"Express 4-hour service saved me
+                        before an important meeting. My blazer was pressed and back with me in 3.5 hours. Incredible!"
+                    </blockquote>
+                    <div class="flex items-center gap-3 border-t border-iron-50 pt-4">
+                        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=80&q=80"
+                            alt="Arun" class="w-9 h-9 rounded-full object-cover border-2 border-brand-200">
+                        <div>
+                            <p class="font-bold text-xs text-iron-900">Arun Patel</p>
+                            <p class="text-[10px] text-iron-400 font-semibold">Koramangala, Bengaluru</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Rating summary bar -->
+            <div
+                class="mt-10 bg-white rounded-2xl border border-iron-100 p-6 flex flex-col sm:flex-row items-center gap-6 shadow-sm">
+                <div class="text-center flex-shrink-0">
+                    <p class="font-heading text-5xl font-black text-iron-900">4.9</p>
+                    <div class="text-brand-500 text-lg">★★★★★</div>
+                    <p class="text-xs text-iron-400 mt-1">525+ reviews</p>
+                </div>
+                <div class="flex-1 space-y-2 w-full">
+                    <div class="flex items-center gap-2 text-xs text-iron-600"><span class="w-4 flex-shrink-0">5★</span>
+                        <div class="flex-1 bg-iron-100 rounded-full h-2">
+                            <div class="bg-brand-500 h-2 rounded-full" style="width:85%"></div>
+                        </div><span class="w-8 text-right">85%</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-xs text-iron-600"><span class="w-4 flex-shrink-0">4★</span>
+                        <div class="flex-1 bg-iron-100 rounded-full h-2">
+                            <div class="bg-brand-500 h-2 rounded-full" style="width:10%"></div>
+                        </div><span class="w-8 text-right">10%</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-xs text-iron-600"><span class="w-4 flex-shrink-0">3★</span>
+                        <div class="flex-1 bg-iron-100 rounded-full h-2">
+                            <div class="bg-brand-500 h-2 rounded-full" style="width:3%"></div>
+                        </div><span class="w-8 text-right">3%</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-xs text-iron-600"><span class="w-4 flex-shrink-0">2★</span>
+                        <div class="flex-1 bg-iron-100 rounded-full h-2">
+                            <div class="bg-brand-500 h-2 rounded-full" style="width:1%"></div>
+                        </div><span class="w-8 text-right">1%</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-xs text-iron-600"><span class="w-4 flex-shrink-0">1★</span>
+                        <div class="flex-1 bg-iron-100 rounded-full h-2">
+                            <div class="bg-brand-500 h-2 rounded-full" style="width:1%"></div>
+                        </div><span class="w-8 text-right">1%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="py-14 bg-white border-t border-iron-100">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6">
+            <div class="bg-iron-900 rounded-[28px] p-8 sm:p-10 relative overflow-hidden text-white shadow-2xl">
+                <div
+                    class="absolute -top-20 -right-20 w-48 h-48 bg-brand-500/20 rounded-full blur-3xl pointer-events-none">
+                </div>
+                <div
+                    class="absolute -bottom-16 -left-16 w-40 h-40 bg-blue-500/20 rounded-full blur-3xl pointer-events-none">
+                </div>
+                <div class="relative z-10 space-y-6">
+                    <div class="text-center">
+                        <h2 class="font-heading text-2xl sm:text-3xl font-extrabold">Get In Touch</h2>
+                        <p class="text-iron-400 text-sm mt-2">Our Bengaluru team is ready to help you</p>
+                    </div>
+                    <form id="contact-form" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label
+                                    class="block text-[10px] font-bold uppercase tracking-wider text-iron-400 mb-1.5">Name</label>
+                                <input type="text" id="form-name" placeholder="Your name"
+                                    class="w-full bg-white/10 border border-white/15 focus:border-brand-500 rounded-xl px-4 py-3 text-sm text-white placeholder-iron-500 focus:outline-none focus:ring-1 focus:ring-brand-500 transition-all"
+                                    required>
+                            </div>
+                            <div>
+                                <label
+                                    class="block text-[10px] font-bold uppercase tracking-wider text-iron-400 mb-1.5">Phone</label>
+                                <input type="tel" id="form-phone" placeholder="+91 98765 43210"
+                                    class="w-full bg-white/10 border border-white/15 focus:border-brand-500 rounded-xl px-4 py-3 text-sm text-white placeholder-iron-500 focus:outline-none focus:ring-1 focus:ring-brand-500 transition-all">
+                            </div>
+                        </div>
+                        <div>
+                            <label
+                                class="block text-[10px] font-bold uppercase tracking-wider text-iron-400 mb-1.5">Email</label>
+                            <input type="email" id="form-email" placeholder="your@email.com"
+                                class="w-full bg-white/10 border border-white/15 focus:border-brand-500 rounded-xl px-4 py-3 text-sm text-white placeholder-iron-500 focus:outline-none focus:ring-1 focus:ring-brand-500 transition-all"
+                                required>
+                        </div>
+                        <div>
+                            <label
+                                class="block text-[10px] font-bold uppercase tracking-wider text-iron-400 mb-1.5">Message</label>
+                            <textarea id="form-message" rows="3" placeholder="How can we help you?"
+                                class="w-full bg-white/10 border border-white/15 focus:border-brand-500 rounded-xl px-4 py-3 text-sm text-white placeholder-iron-500 focus:outline-none focus:ring-1 focus:ring-brand-500 transition-all"
+                                required></textarea>
+                        </div>
+                        <div class="flex flex-col sm:flex-row items-center gap-4">
+                            <button type="submit"
+                                class="w-full sm:w-auto px-8 py-3 bg-brand-500 hover:bg-brand-600 text-white font-bold text-sm rounded-xl shadow-lg shadow-brand-500/30 transition-all hover:-translate-y-0.5">Send
+                                Message</button>
+                            <span class="text-xs text-iron-400">or call <a href="tel:+918055554766"
+                                    class="text-brand-400 hover:text-brand-300 font-bold underline">+91 80
+                                    5555-IRON</a></span>
+                        </div>
+                        <div id="form-success"
+                            class="hidden bg-emerald-500/20 border border-emerald-500/30 text-emerald-300 text-sm font-semibold px-4 py-3 rounded-xl text-center">
+                            ✓ Message sent! We'll get back to you within 24 hours.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="bg-[#020617] text-slate-300 py-12 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col xl:flex-row items-start xl:items-center justify-between gap-8 border-b border-slate-800 pb-8">
+                <div class="space-y-4 max-w-xl">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-2xl bg-sky-500 flex items-center justify-center shadow-lg shadow-sky-500/20">
+                            <i data-lucide="shirt" class="w-5 h-5 text-white"></i>
+                        </div>
+                        <div>
+                            <p class="font-heading text-xl font-black text-white">IronNow</p>
+                            <p class="text-[10px] uppercase tracking-[0.32em] text-slate-500">ON-DEMAND</p>
+                        </div>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed">Premium ironing delivered from Bengaluru’s top local dhobis. Fast pickup, expert pressing, and seamless doorstep service.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 w-full xl:w-auto">
+                    <div>
+                        <h4 class="text-white font-semibold uppercase tracking-[0.3em] text-[10px] mb-4">Menu</h4>
+                        <div class="space-y-3 text-sm">
+                            <a href="#discover" class="block text-slate-400 hover:text-white transition-colors">Home</a>
+                            <a href="#book-ironing" class="block text-slate-400 hover:text-white transition-colors">How It Works</a>
+                            <a href="#featured-shops" class="block text-slate-400 hover:text-white transition-colors">Features</a>
+                            <a href="#contact" class="block text-slate-400 hover:text-white transition-colors">Contact</a>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold uppercase tracking-[0.3em] text-[10px] mb-4">Support</h4>
+                        <div class="space-y-3 text-sm">
+                            <a href="tel:+918055554766" class="block text-slate-400 hover:text-white transition-colors">Call +91 80 5555-IRON</a>
+                            <a href="mailto:help@ironnow.com" class="block text-slate-400 hover:text-white transition-colors">help@ironnow.com</a>
+                            <a href="#" class="block text-slate-400 hover:text-white transition-colors">Privacy Policy</a>
+                            <a href="#" class="block text-slate-400 hover:text-white transition-colors">Terms & Conditions</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-slate-500">
+                <p>© 2026 IronNow Bengaluru. All rights reserved.</p>
+                <p>Made with ❤️ in Bengaluru, India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== SHOP DETAILS MODAL ===== -->
+    <div id="shop-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden" aria-hidden="true">
+        <div id="shop-modal-backdrop"
+            class="absolute inset-0 bg-iron-950/70 backdrop-blur-sm opacity-0 transition-opacity duration-300"></div>
+        <div id="shop-modal-sheet"
+            class="relative bg-white rounded-2xl w-full max-w-md shadow-2xl z-10 p-6 transform scale-95 opacity-0 transition-all duration-300">
+            <button id="shop-modal-close"
+                class="absolute top-4 right-4 p-1.5 rounded-xl hover:bg-iron-100 text-iron-500 transition-colors"><i
+                    data-lucide="x" class="w-4 h-4"></i></button>
+            <div id="shop-modal-content" class="space-y-3"></div>
+        </div>
+    </div>
+
+    <!-- ===== AUTH MODAL ===== -->
+    <div id="auth-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden" aria-hidden="true">
+        <div id="auth-backdrop"
+            class="absolute inset-0 bg-iron-950/70 backdrop-blur-sm opacity-0 transition-opacity duration-300"></div>
+        <div id="auth-sheet"
+            class="relative bg-white rounded-2xl w-full max-w-sm shadow-2xl z-10 p-6 transform scale-95 opacity-0 transition-all duration-300">
+            <button id="auth-close-btn"
+                class="absolute top-4 right-4 p-1.5 rounded-xl hover:bg-iron-100 text-iron-500"><i data-lucide="x"
+                    class="w-4 h-4"></i></button>
+
+            <div class="text-center space-y-1 mb-5">
+                <div
+                    class="w-14 h-14 bg-gradient-to-br from-brand-500 to-brand-700 rounded-2xl flex items-center justify-center mx-auto shadow-md shadow-brand-500/25">
+                    <i data-lucide="shirt" class="w-7 h-7 text-white"></i>
+                </div>
+                <h3 class="font-heading text-xl font-bold text-iron-900 pt-2">Welcome back</h3>
+                <p class="text-iron-500 text-sm">Sign in to track orders &amp; manage pickups</p>
+            </div>
+
+            <!-- Role Tabs -->
+            <div class="grid grid-cols-2 gap-2 bg-iron-100 rounded-xl p-1 mb-4" id="auth-role-tabs">
+                <button type="button" data-role="customer"
+                    class="auth-role-tab active-auth-tab flex items-center justify-center gap-1.5 text-sm font-semibold rounded-lg py-2.5 transition-all">
+                    <i data-lucide="user" class="w-3.5 h-3.5"></i> Customer
+                </button>
+                <button type="button" data-role="admin"
+                    class="auth-role-tab flex items-center justify-center gap-1.5 text-sm font-semibold rounded-lg py-2.5 text-iron-600 transition-all">
+                    <i data-lucide="shield" class="w-3.5 h-3.5"></i> Admin
+                </button>
+            </div>
+
+            <form id="auth-form" class="space-y-3.5 text-left" autocomplete="off">
+                <input type="hidden" id="auth-role" value="customer">
+
+                <div>
+                    <label class="block text-xs font-semibold text-iron-700 mb-1.5" for="auth-username">Username</label>
+                    <div class="relative">
+                        <i data-lucide="user"
+                            class="w-4 h-4 text-iron-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                        <input type="text" id="auth-username" placeholder="Enter your username" autocomplete="off"
+                            class="w-full border border-iron-200 focus:border-brand-500 rounded-xl py-3 pl-10 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/20"
+                            required>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold text-iron-700 mb-1.5" for="auth-password">Password</label>
+                    <div class="relative">
+                        <i data-lucide="lock"
+                            class="w-4 h-4 text-iron-400 absolute left-3.5 top-1/2 -translate-y-1/2"></i>
+                        <input type="password" id="auth-password" placeholder="Enter your password" autocomplete="off"
+                            class="w-full border border-iron-200 focus:border-brand-500 rounded-xl py-3 pl-10 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/20"
+                            required>
+                    </div>
+                </div>
+
+                <div class="flex items-center justify-between pt-0.5">
+                    <label class="flex items-center gap-2 text-xs font-medium text-iron-600 cursor-pointer select-none">
+                        <input type="checkbox" id="auth-show-password"
+                            class="w-3.5 h-3.5 rounded border-iron-300 text-brand-500 focus:ring-brand-500/30">
+                        Show password
+                    </label>
+                    <a href="#" class="text-xs font-semibold text-brand-500 hover:text-brand-600">Forgot password?</a>
+                </div>
+
+                <button type="submit"
+                    class="w-full bg-brand-500 hover:bg-brand-600 text-white font-bold py-3 rounded-xl transition-colors shadow-md shadow-brand-500/20 flex items-center justify-center gap-2">
+                    <i data-lucide="log-in" class="w-4 h-4"></i>
+                    <span>Sign In</span>
+                </button>
+            </form>
+
+            <p id="auth-message" class="text-sm font-medium text-center mt-3"></p>
+
+            <div class="flex items-center gap-1.5 justify-center text-[11px] text-iron-400 mt-4 pt-4 border-t border-iron-100">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5"></i>
+                Your credentials are encrypted and never shared
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== CHECKOUT SUCCESS MODAL ===== -->
+    <div id="checkout-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden" aria-hidden="true">
+        <div id="checkout-backdrop"
+            class="absolute inset-0 bg-iron-950/70 backdrop-blur-sm opacity-0 transition-opacity duration-300"></div>
+        <div id="checkout-sheet"
+            class="relative bg-white rounded-2xl w-full max-w-md shadow-2xl z-10 p-8 transform scale-95 opacity-0 transition-all duration-300 text-center space-y-5">
+            <div class="w-20 h-20 bg-emerald-100 rounded-full flex items-center justify-center mx-auto">
+                <i data-lucide="check-circle" class="w-10 h-10 text-emerald-600"></i>
+            </div>
+            <h3 class="font-heading text-xl font-bold text-iron-900">Pickup Scheduled! 🎉</h3>
+            <p class="text-iron-500 text-sm">Your garments will be picked up within 2 hours and returned crease-free in
+                24 hours.</p>
+            <div class="bg-iron-50 rounded-2xl p-5 text-left space-y-2.5 text-sm">
+                <div class="flex justify-between"><span class="text-iron-500">📍 Address</span><span id="co-address"
+                        class="font-semibold text-iron-900 text-right max-w-[55%] truncate"></span></div>
+                <div class="flex justify-between"><span class="text-iron-500">👔 Items</span><span id="co-items"
+                        class="font-semibold text-iron-900"></span></div>
+                <div class="flex justify-between"><span class="text-iron-500">�️ Photos</span><span id="co-photos"
+                        class="font-semibold text-iron-900">None</span></div>
+                <div class="flex justify-between"><span class="text-iron-500">�💰 Total</span><span id="co-total"
+                        class="font-bold text-brand-600 text-base"></span></div>
+                <div class="flex justify-between"><span class="text-iron-500">📅 Return By</span><span
+                        class="font-semibold text-iron-900">Within 24 Hours</span></div>
+            </div>
+            <button id="checkout-close-btn"
+                class="w-full bg-brand-500 hover:bg-brand-600 text-white font-bold py-3.5 rounded-xl transition-colors shadow-md">Done</button>
+        </div>
+    </div>
+
+    <!-- ===== CART DRAWER (mobile floating) ===== -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+        <div id="cart-drawer-backdrop"
+            class="absolute inset-0 bg-iron-950/50 backdrop-blur-sm opacity-0 transition-opacity duration-300"></div>
+        <div id="cart-drawer-panel"
+            class="absolute right-0 top-0 bottom-0 w-80 bg-white shadow-2xl flex flex-col z-10 transform translate-x-full transition-transform duration-300">
+            <div class="px-5 py-4 bg-iron-900 text-white flex items-center justify-between flex-shrink-0">
+                <h3 class="font-heading font-bold flex items-center gap-2"><i data-lucide="shopping-cart"
+                        class="w-4 h-4 text-brand-400"></i> Your Cart</h3>
+                <button id="btn-cart-close"
+                    class="p-1.5 rounded-lg hover:bg-white/10 text-iron-400 transition-colors"><i data-lucide="x"
+                        class="w-4 h-4"></i></button>
+            </div>
+            <div id="cart-drawer-items" class="flex-1 overflow-y-auto divide-y divide-iron-50 p-4 space-y-2">
+                <p class="text-center text-iron-400 text-sm py-8">No items yet</p>
+            </div>
+            <div id="cart-drawer-footer" class="p-4 border-t border-iron-100 space-y-3">
+                <div class="flex justify-between font-bold text-iron-900"><span>Total</span><span
+                        id="cart-drawer-total">₹0</span></div>
+                <button id="cart-drawer-checkout"
+                    class="w-full bg-brand-500 hover:bg-brand-600 text-white font-bold py-3 rounded-xl transition-colors">Schedule
+                    Pickup</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            lucide.createIcons();
+
+            function bindHoverClasses(root = document) {
+                root.querySelectorAll("*").forEach((element) => {
+                    const hoverClasses = Array.from(element.classList).filter((cls) => cls.startsWith("hover:"));
+                    if (!hoverClasses.length) return;
+
+                    const activeClasses = hoverClasses.map((cls) => cls.slice(6));
+                    hoverClasses.forEach((cls) => element.classList.remove(cls));
+
+                    element.addEventListener("mouseenter", () => {
+                        element.classList.add(...activeClasses);
+                    });
+                    element.addEventListener("mouseleave", () => {
+                        element.classList.remove(...activeClasses);
+                    });
+                });
+            }
+
+            bindHoverClasses();
+            requestNotificationPermission();
+
+            // ── MOBILE DRAWER ──
+            const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+            const mobileDrawer = document.getElementById("mobile-drawer");
+            const drawerBackdrop = document.getElementById("drawer-backdrop");
+            const mobileCloseBtn = document.getElementById("mobile-close-btn");
+            const mobileNavLinks = document.querySelectorAll(".mobile-nav-link");
+
+            function openDrawer() {
+                mobileDrawer.classList.remove("translate-x-full");
+                drawerBackdrop.classList.remove("opacity-0");
+                drawerBackdrop.classList.add("opacity-100");
+                document.body.classList.add("overflow-hidden");
+            }
+            function closeDrawer() {
+                mobileDrawer.classList.add("translate-x-full");
+                drawerBackdrop.classList.remove("opacity-100");
+                drawerBackdrop.classList.add("opacity-0");
+                document.body.classList.remove("overflow-hidden");
+            }
+            window.closeDrawer = closeDrawer;
+            mobileMenuBtn.addEventListener("click", openDrawer);
+            mobileCloseBtn.addEventListener("click", closeDrawer);
+            drawerBackdrop.addEventListener("click", closeDrawer);
+            mobileNavLinks.forEach(l => l.addEventListener("click", closeDrawer));
+
+            // ── HEADER SCROLL ──
+            const header = document.getElementById("main-header");
+            window.addEventListener("scroll", () => {
+                header.classList.toggle("shadow-md", window.scrollY > 20);
+            });
+
+            // ── GEO CONSTANTS ──
+            const BENGALURU_CENTER = { lat: 12.9716, lon: 77.5946 };
+            const AREA_COORDS = {
+                "indiranagar": { lat: 12.971899, lon: 77.641151 },
+                "koramangala": { lat: 12.935192, lon: 77.624480 },
+                "hsr layout": { lat: 12.910078, lon: 77.645027 },
+                "jayanagar": { lat: 12.930773, lon: 77.583854 },
+                "whitefield": { lat: 12.969818, lon: 77.749969 }
+            };
+
+            function deg2rad(d) { return d * (Math.PI / 180); }
+            function haversine(lat1, lon1, lat2, lon2) {
+                const R = 6371, dLat = deg2rad(lat2 - lat1), dLon = deg2rad(lon2 - lon1);
+                const a = Math.sin(dLat / 2) ** 2 + Math.cos(deg2rad(lat1)) * Math.cos(deg2rad(lat2)) * Math.sin(dLon / 2) ** 2;
+                return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+            }
+
+            function requestNotificationPermission() {
+                if (!('Notification' in window)) return;
+                if (Notification.permission === 'default') {
+                    Notification.requestPermission();
+                }
+            }
+
+            function sendNotification(title, body) {
+                if (!('Notification' in window)) return;
+                if (Notification.permission !== 'granted') return;
+                try {
+                    new Notification(title, {
+                        body,
+                        icon: 'assets/images/hero_bg.png'
+                    });
+                } catch (e) {
+                    console.warn('Notification failed', e);
+                }
+            }
+
+            async function reverseGeocode(lat, lon) {
+                try {
+                    const r = await fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${lat}&lon=${lon}&zoom=18&addressdetails=1`, { headers: { 'Accept-Language': 'en' } });
+                    const d = await r.json();
+                    if (d?.address) {
+                        const a = d.address;
+                        const place = a.suburb || a.neighbourhood || a.village || a.hamlet || a.locality || a.city_district || a.road || a.city || a.town;
+                        const city = a.city || a.town || a.village || a.state_district || a.state || a.country;
+                        if (place && city) return `${place}, ${city}`;
+                        if (city) return city;
+                        if (d.display_name) return d.display_name.split(',').slice(0, 2).join(', ');
+                    }
+                } catch { }
+                return `${lat.toFixed(3)}, ${lon.toFixed(3)}`;
+            }
+
+            function updateShopDistances(uLat, uLon) {
+                document.querySelectorAll(".shop-card").forEach(c => {
+                    const d = haversine(uLat, uLon, +c.dataset.lat, +c.dataset.lon);
+                    c.dataset.distance = d;
+                    const el = c.querySelector(".shop-distance");
+                    if (el) el.textContent = d.toFixed(1) + " km";
+                });
+                document.querySelectorAll(".disc-distance").forEach(el => {
+                    const d = haversine(uLat, uLon, +el.dataset.lat, +el.dataset.lon);
+                    el.textContent = d.toFixed(1) + " km";
+                });
+            }
+
+            function updateWeatherStatus(text) {
+                const el = document.getElementById("weather-status");
+                if (el) el.textContent = text;
+            }
+
+            async function fetchWeather(lat, lon) {
+                try {
+                    const res = await fetch(`https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true&temperature_unit=celsius&windspeed_unit=kmh&timezone=auto`);
+                    if (!res.ok) throw new Error('Weather fetch failed');
+                    const data = await res.json();
+                    const current = data.current_weather || {};
+                    const temp = Math.round(current.temperature ?? 0);
+                    const wind = Math.round(current.windspeed ?? 0);
+                    const weatherCode = current.weathercode;
+                    const codeMap = {
+                        0: 'Clear sky', 1: 'Mainly clear', 2: 'Partly cloudy', 3: 'Overcast',
+                        45: 'Fog', 48: 'Depositing rime fog', 51: 'Light drizzle', 53: 'Moderate drizzle',
+                        55: 'Dense drizzle', 56: 'Freezing drizzle', 57: 'Dense freezing drizzle',
+                        61: 'Slight rain', 63: 'Moderate rain', 65: 'Heavy rain', 66: 'Freezing rain',
+                        67: 'Heavy freezing rain', 71: 'Slight snow fall', 73: 'Moderate snow fall',
+                        75: 'Heavy snow fall', 77: 'Snow grains', 80: 'Slight rain showers',
+                        81: 'Moderate rain showers', 82: 'Violent rain showers', 85: 'Slight snow showers',
+                        86: 'Heavy snow showers', 95: 'Thunderstorm', 96: 'Thunderstorm with hail',
+                        99: 'Thunderstorm with heavy hail'
+                    };
+                    const condition = codeMap[weatherCode] || 'Clear';
+                    let advice = 'Normal delivery time expected.';
+                    const lc = condition.toLowerCase();
+                    if (/rain|storm|drizzle|snow|thunder|fog|mist/i.test(lc)) {
+                        advice = 'Light delays possible; pickup may run later.';
+                    } else if (temp >= 33) {
+                        advice = 'High temperatures may slow pickup a little.';
+                    } else if (temp <= 10) {
+                        advice = 'Cool weather; normal delivery time expected.';
+                    }
+                    updateWeatherStatus(`${condition}, ${temp}°C, wind ${wind} km/h — ${advice}`);
+                } catch (e) {
+                    updateWeatherStatus('Weather information is unavailable right now.');
+                }
+            }
+
+            function setLocationLabel(label) {
+                const headerText = document.getElementById("header-location-text");
+                const cartAddress = document.getElementById("cart-address");
+                if (headerText) headerText.textContent = label;
+                if (cartAddress) cartAddress.value = label;
+            }
+
+            function setHeroStatus(text, color = "bg-iron-500") {
+                const dot = document.getElementById("hero-status-dot");
+                const txt = document.getElementById("hero-status-text");
+                if (dot) { dot.className = `w-1.5 h-1.5 rounded-full flex-shrink-0 ${color}`; }
+                if (txt) txt.textContent = text;
+            }
+
+            async function geolocate(targetInput) {
+                if (!navigator.geolocation) {
+                    setHeroStatus("Location unavailable", "bg-iron-500");
+                    setLocationLabel("Location unavailable");
+                    return;
+                }
+                setHeroStatus("Detecting location…", "bg-brand-500 animate-pulse");
+                navigator.geolocation.getCurrentPosition(async pos => {
+                    const { latitude: lat, longitude: lon, accuracy } = pos.coords;
+                    const uLat = lat;
+                    const uLon = lon;
+                    const label = await reverseGeocode(uLat, uLon);
+                    if (targetInput) targetInput.value = label;
+                    setLocationLabel(label);
+                    updateShopDistances(uLat, uLon);
+                    await fetchWeather(uLat, uLon);
+                    setHeroStatus(`Current location • ${label}`, "bg-emerald-500");
+                    sendNotification('Location updated', `Current location set to ${label}`);
+                }, () => {
+                    const fallback = "Koramangala, Bengaluru";
+                    setHeroStatus("Defaulting to Koramangala", "bg-iron-500");
+                    updateShopDistances(12.935192, 77.624480);
+                    setLocationLabel(fallback);
+                }, { timeout: 12000, maximumAge: 0, enableHighAccuracy: true });
+            }
+
+            const cartAddress = document.getElementById("cart-address");
+            const headerLocationBtn = document.getElementById("header-location-btn");
+            const cartLocateBtn = document.getElementById("btn-cart-locate");
+            const fullscreenBtn = document.getElementById("btn-fullscreen");
+            const fullscreenIcon = document.getElementById("fullscreen-icon");
+
+            function updateFullscreenButton() {
+                if (!fullscreenBtn || !fullscreenIcon) return;
+                const isFullscreen = Boolean(document.fullscreenElement);
+                fullscreenBtn.title = isFullscreen ? "Exit fullscreen" : "Enter fullscreen";
+                fullscreenBtn.setAttribute("aria-label", isFullscreen ? "Exit fullscreen" : "Enter fullscreen");
+                fullscreenIcon.setAttribute("data-lucide", isFullscreen ? "minimize-2" : "maximize-2");
+                lucide.createIcons();
+            }
+
+            async function toggleFullscreen() {
+                try {
+                    if (!document.fullscreenElement) {
+                        await document.documentElement.requestFullscreen();
+                    } else {
+                        await document.exitFullscreen();
+                    }
+                } catch (error) {
+                    console.warn("Fullscreen toggle failed", error);
+                }
+            }
+
+            fullscreenBtn?.addEventListener("click", toggleFullscreen);
+            document.addEventListener("fullscreenchange", updateFullscreenButton);
+            updateFullscreenButton();
+
+            headerLocationBtn?.addEventListener("click", () => geolocate(cartAddress));
+            cartLocateBtn?.addEventListener("click", () => geolocate(cartAddress));
+
+            if (cartAddress) {
+                cartAddress.addEventListener("input", () => {
+                    const label = cartAddress.value.trim() || "Select your location";
+                    const headerText = document.getElementById("header-location-text");
+                    if (headerText) headerText.textContent = label;
+                });
+            }
+
+            document.querySelectorAll(".hero-suggestion").forEach(btn => {
+                btn.addEventListener("click", async () => {
+                    const text = btn.querySelector("span")?.textContent || btn.textContent;
+                    const locationName = text.replace(", Bengaluru", "").trim().toLowerCase();
+                    const coords = AREA_COORDS[locationName] || BENGALURU_CENTER;
+                    setLocationLabel(text.trim());
+                    updateShopDistances(coords.lat, coords.lon);
+                    await fetchWeather(coords.lat, coords.lon);
+                    setHeroStatus("Location: " + text.trim(), "bg-blue-500");
+                });
+            });
+
+            // Auto-detect on load
+            geolocate(cartAddress);
+
+            // ── DISCOVER CATEGORY FILTER ──
+            document.querySelectorAll(".discover-cat").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    document.querySelectorAll(".discover-cat").forEach(b => {
+                        b.className = "discover-cat flex-shrink-0 flex flex-col items-center gap-1.5 bg-white border border-iron-200 text-iron-700 rounded-2xl px-5 py-3.5 hover:border-brand-400 hover:text-brand-500 transition-all min-w-[80px]";
+                    });
+                    btn.className = "discover-cat flex-shrink-0 flex flex-col items-center gap-1.5 bg-brand-500 text-white rounded-2xl px-5 py-3.5 shadow-md shadow-brand-500/20 transition-all min-w-[80px]";
+                    const cat = btn.dataset.cat;
+                    document.querySelectorAll(".discover-card").forEach(c => {
+                        const cats = c.dataset.cats || "";
+                        c.style.display = (cat === "all" || cats.includes(cat)) ? "" : "none";
+                    });
+                });
+            });
+
+            // ── SHOP FILTERS ──
+            document.querySelectorAll(".shop-filter").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    document.querySelectorAll(".shop-filter").forEach(b => {
+                        b.className = "shop-filter flex-shrink-0 px-4 py-2 bg-white text-iron-600 border border-iron-200 text-xs font-bold rounded-full hover:border-brand-400 transition-colors";
+                    });
+                    btn.className = "shop-filter flex-shrink-0 px-4 py-2 bg-iron-900 text-white text-xs font-bold rounded-full";
+                    const filter = btn.dataset.filter;
+                    const cards = Array.from(document.querySelectorAll(".shop-card"));
+                    if (filter === "closest") {
+                        cards.sort((a, b) => +a.dataset.distance - +b.dataset.distance);
+                        const grid = document.getElementById("shops-grid");
+                        cards.forEach(c => { c.style.display = ""; grid.appendChild(c); });
+                    } else {
+                        cards.forEach(c => {
+                            if (filter === "all") { c.style.display = ""; return; }
+                            if (filter === "top-rated" && c.dataset.topRated === "true") { c.style.display = ""; return; }
+                            if (filter === "express" && c.dataset.express === "true") { c.style.display = ""; return; }
+                            if (filter === "coal" && c.dataset.coal === "true") { c.style.display = ""; return; }
+                            c.style.display = "none";
+                        });
+                    }
+                });
+            });
+
+            // ── SHOP DETAILS MODAL ──
+            const shopData = {
+                1: {
+                    name: "Rama Dhobi Services", location: "Indiranagar", rating: "4.9 ★ (240+ reviews)", hours: "Mon–Sat 8AM–9PM, Sun 9AM–6PM", phone: "+91 80 4402-9112", pricing: [
+                        { s: "Steam Press (Shirt/Kurta)", p: "₹10/item" }, { s: "Steam Press (Saree/Dress)", p: "₹25/item" },
+                        { s: "Steam Press (Blazer)", p: "₹60/item" }, { s: "Liquid Starch Add-on", p: "+₹5/item" }, { s: "Express Delivery", p: "+₹40 flat" }
+                    ]
+                },
+                2: {
+                    name: "Muniraju Coal Press", location: "Koramangala", rating: "4.8 ★ (180+ reviews)", hours: "Daily 7AM–10PM", phone: "+91 80 8821-4560", pricing: [
+                        { s: "Coal Box Press (Shirt/Pant)", p: "₹8/item" }, { s: "Coal Box Press (Saree/Dhoti)", p: "₹20/item" },
+                        { s: "Steam Press (Saree/Kurta)", p: "₹25/item" }, { s: "Rice Starch", p: "+₹6/item" }
+                    ]
+                },
+                3: {
+                    name: "Anand Steam Hub", location: "HSR Layout", rating: "4.6 ★ (95+ reviews)", hours: "Mon–Fri 8AM–8PM, Sat 9AM–5PM", phone: "+91 80 1290-4589", pricing: [
+                        { s: "Boiler Steam (Shirt/Pant)", p: "₹12/item" }, { s: "Boiler Steam (Designer Suit)", p: "₹50/item" },
+                        { s: "Express 2-Hour Turnaround", p: "+₹50 flat" }
+                    ]
+                },
+                4: {
+                    name: "Krishna Boutique Press", location: "Whitefield", rating: "4.9 ★ (310+ reviews)", hours: "Mon–Sat 8AM–8PM, Sun Closed", phone: "+91 80 9022-6712", pricing: [
+                        { s: "Silk/Zari Ironing", p: "₹50/item" }, { s: "Steam Press (Silk Kurtas)", p: "₹30/item" },
+                        { s: "Premium Starch (Cotton Sarees)", p: "₹40/item" }
+                    ]
+                }
+            };
+
+            const shopModal = document.getElementById("shop-modal");
+            const shopBackdrop = document.getElementById("shop-modal-backdrop");
+            const shopSheet = document.getElementById("shop-modal-sheet");
+            const shopContent = document.getElementById("shop-modal-content");
+
+            function openShopModal(id) {
+                const s = shopData[id]; if (!s) return;
+                shopContent.innerHTML = `
+            <h3 class="font-heading text-lg font-bold text-iron-900">${s.name}</h3>
+            <p class="text-[10px] text-iron-400 font-bold uppercase tracking-wide">${s.location} • ${s.rating}</p>
+            <div class="text-xs text-iron-600 space-y-1 bg-iron-50 rounded-xl p-3">
+                <p>🕐 ${s.hours}</p>
+                <p>📞 ${s.phone}</p>
+            </div>
+            <div class="border-t border-iron-100 pt-3">
+                <p class="text-[10px] font-bold text-iron-400 uppercase tracking-wider mb-2">Price List</p>
+                <div class="space-y-2">${s.pricing.map(p => `<div class="flex justify-between text-xs font-medium py-1.5 border-b border-iron-50"><span class="text-iron-700">${p.s}</span><span class="font-bold text-iron-900">${p.p}</span></div>`).join("")}</div>
+            </div>
+        `;
+                shopModal.classList.remove("hidden");
+                shopModal.setAttribute("aria-hidden", "false");
+                setTimeout(() => {
+                    shopBackdrop.classList.add("opacity-100");
+                    shopSheet.classList.remove("scale-95", "opacity-0");
+                    shopSheet.classList.add("scale-100", "opacity-100");
+                }, 10);
+                document.body.classList.add("overflow-hidden");
+                lucide.createIcons();
+            }
+            function closeShopModal() {
+                shopBackdrop.classList.remove("opacity-100");
+                shopSheet.classList.add("scale-95", "opacity-0");
+                shopSheet.classList.remove("scale-100", "opacity-100");
+                setTimeout(() => { shopModal.classList.add("hidden"); shopModal.setAttribute("aria-hidden", "true"); }, 300);
+                document.body.classList.remove("overflow-hidden");
+            }
+            document.getElementById("shop-modal-close").addEventListener("click", closeShopModal);
+            shopBackdrop.addEventListener("click", closeShopModal);
+            document.querySelectorAll(".btn-shop-details").forEach(btn => btn.addEventListener("click", () => openShopModal(btn.dataset.shopId)));
+            document.querySelectorAll(".btn-shop-directions").forEach(btn => btn.addEventListener("click", () => alert("Opening route directions to the nearest dhobi partner in Bengaluru…")));
+
+            // ── CART SYSTEM ──
+            const cartState = {}; // { id: { name, price, qty } }
+            const cartEmpty = document.getElementById("cart-empty-state");
+            const cartList = document.getElementById("cart-items-list");
+            const cartTotals = document.getElementById("cart-totals");
+            const cartSubtotal = document.getElementById("cart-subtotal");
+            const cartTotal = document.getElementById("cart-total");
+            const cartItemCount = document.getElementById("cart-item-count");
+            const cartCountBadge = document.getElementById("cart-count-badge");
+
+            const cartUploadInput = document.getElementById("cart-upload-input");
+            const cartUploadList = document.getElementById("cart-upload-list");
+            const cartUploadNote = document.getElementById("cart-upload-note");
+
+            function renderCartUploads() {
+                if (!cartUploadInput || !cartUploadList) return;
+                const files = Array.from(cartUploadInput.files || []);
+                if (files.length === 0) {
+                    cartUploadList.innerHTML = `<p class="text-xs text-iron-400">No photos selected yet.</p>`;
+                    return;
+                }
+                const visibleFiles = files.slice(0, 5);
+                cartUploadList.innerHTML = visibleFiles.map(file => `
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="truncate">${file.name}</span>
+                        <span class="text-[10px] text-iron-400">${Math.round(file.size / 1024)} KB</span>
+                    </div>
+                `).join('');
+                if (files.length > 5) {
+                    cartUploadList.innerHTML += `<p class="text-[10px] text-amber-500">Showing first 5 of ${files.length} photos.</p>`;
+                }
+            }
+
+            async function uploadClothingPhotos(files) {
+                if (!files || files.length === 0) {
+                    return { success: true, message: 'No photos attached.' };
+                }
+                const formData = new FormData();
+                Array.from(files).slice(0, 5).forEach((file, idx) => {
+                    formData.append('garment_photos', file);
+                });
+                formData.append('address', document.getElementById('cart-address').value.trim() || '');
+                formData.append('cartItems', JSON.stringify(Object.values(cartState).filter(item => item.qty > 0)));
+                const apiUrl = '/api/upload-clothing-photo';
+
+                try {
+                    const response = await fetch(apiUrl, {
+                        method: 'POST',
+                        body: formData,
+                    });
+                    if (!response.ok) throw new Error('Upload request failed');
+                    const result = await response.json().catch(() => ({}));
+                    return { success: true, message: result.message || `${Math.min(files.length, 5)} photo(s) attached.` };
+                } catch (error) {
+                    return {
+                        success: false,
+                        message: 'Photo upload endpoint unavailable. Files are retained locally until backend is configured.',
+                    };
+                }
+            }
+
+            const cartUploadClear = document.getElementById('cart-upload-clear');
+            if (cartUploadInput) {
+                cartUploadInput.addEventListener('change', renderCartUploads);
+            }
+            if (cartUploadClear && cartUploadInput) {
+                cartUploadClear.addEventListener('click', () => {
+                    cartUploadInput.value = '';
+                    renderCartUploads();
+                });
+            }
+
+            function totalItems() { return Object.values(cartState).reduce((s, v) => s + v.qty, 0); }
+            function computeTotal() {
+                let sub = Object.values(cartState).reduce((s, v) => s + v.price * v.qty, 0);
+                let add = 0;
+                const itemCount = totalItems();
+                const starchOn = document.getElementById("addon-starch").checked;
+                const expressOn = document.getElementById("addon-express").checked;
+                const hangerOn = document.getElementById("addon-hanger").checked;
+                const dustOn = document.getElementById("addon-dustbag").checked;
+                if (starchOn) { add += 5 * itemCount; document.getElementById("addon-starch-cost").textContent = "₹" + (5 * itemCount); }
+                if (expressOn) add += 40;
+                if (hangerOn) add += 20;
+                if (dustOn) { add += 10 * itemCount; document.getElementById("addon-dustbag-cost").textContent = "₹" + (10 * itemCount); }
+                ["addon-row-starch", "addon-row-express", "addon-row-hanger", "addon-row-dustbag"].forEach((id, i) => {
+                    const el = document.getElementById(id);
+                    if (el) el.classList.toggle("hidden", ![starchOn, expressOn, hangerOn, dustOn][i]);
+                });
+                return { sub, total: sub + add };
+            }
+
+            function renderCart() {
+                const items = Object.values(cartState).filter(v => v.qty > 0);
+                const isEmpty = items.length === 0;
+                cartEmpty.classList.toggle("hidden", !isEmpty);
+                cartList.classList.toggle("hidden", isEmpty);
+                cartTotals.classList.toggle("hidden", isEmpty);
+
+                const badge = document.getElementById("cart-count-badge");
+                const total = totalItems();
+                badge.textContent = total;
+                badge.classList.toggle("hidden", total === 0);
+                badge.classList.toggle("flex", total > 0);
+                cartItemCount.textContent = total + " item" + (total !== 1 ? "s" : "");
+
+                cartList.innerHTML = items.map(it => `
+            <div class="flex justify-between items-center px-5 py-3 text-xs">
+                <div>
+                    <p class="font-semibold text-iron-800">${it.name}</p>
+                    <p class="text-iron-400">× ${it.qty} = ₹${it.price * it.qty}</p>
+                </div>
+                <div class="flex items-center gap-1.5 border border-iron-200 rounded-xl">
+                    <button class="cart-minus w-7 h-7 flex items-center justify-center text-iron-500 hover:text-brand-600 rounded-xl" data-id="${it.id}">−</button>
+                    <span class="w-5 text-center font-bold text-iron-900">${it.qty}</span>
+                    <button class="cart-plus w-7 h-7 flex items-center justify-center text-iron-500 hover:text-brand-600 rounded-xl" data-id="${it.id}">+</button>
+                </div>
+            </div>
+        `).join("");
+
+                const { sub, total: tot } = computeTotal();
+                cartSubtotal.textContent = "₹" + sub;
+                cartTotal.textContent = "₹" + tot;
+
+                // Update drawer too
+                document.getElementById("cart-drawer-items").innerHTML = isEmpty
+                    ? `<p class="text-center text-iron-400 text-sm py-8">No items yet</p>`
+                    : items.map(it => `<div class="flex justify-between text-xs py-2 border-b border-iron-50"><span class="text-iron-700 font-medium">${it.name} ×${it.qty}</span><span class="font-bold text-iron-900">₹${it.price * it.qty}</span></div>`).join("");
+                document.getElementById("cart-drawer-total").textContent = "₹" + tot;
+
+                // Bind cart inline buttons
+                cartList.querySelectorAll(".cart-minus").forEach(btn => {
+                    btn.addEventListener("click", () => { adjustQty(btn.dataset.id, -1); });
+                });
+                cartList.querySelectorAll(".cart-plus").forEach(btn => {
+                    btn.addEventListener("click", () => { adjustQty(btn.dataset.id, 1); });
+                });
+            }
+
+            function adjustQty(id, delta) {
+                if (!cartState[id]) return;
+                cartState[id].qty = Math.max(0, cartState[id].qty + delta);
+                if (cartState[id].qty === 0) delete cartState[id];
+                // Sync qty display
+                const valEl = document.querySelector(`.qty-val[data-id="${id}"]`);
+                if (valEl) valEl.textContent = cartState[id]?.qty || 0;
+                renderCart();
+            }
+
+            document.querySelectorAll(".qty-btn").forEach(btn => {
+                btn.addEventListener("click", () => {
+                    const id = btn.dataset.id;
+                    const row = btn.closest(".garment-row");
+                    const delta = btn.classList.contains("plus") ? 1 : -1;
+                    if (!cartState[id] && delta > 0) {
+                        cartState[id] = { id, name: row.dataset.name, price: +row.dataset.price, qty: 0 };
+                    }
+                    adjustQty(id, delta);
+                });
+            });
+
+            ["addon-starch", "addon-express", "addon-hanger", "addon-dustbag"].forEach(id => {
+                document.getElementById(id)?.addEventListener("change", renderCart);
+            });
+
+            // Cart locate button
+            document.getElementById("btn-cart-locate").addEventListener("click", () => geolocate(document.getElementById("cart-address")));
+
+            // ── CHECKOUT ──
+            async function triggerCheckout() {
+                const address = document.getElementById("cart-address").value.trim();
+                if (Object.keys(cartState).length === 0) { alert("Please add at least one garment to your cart."); return; }
+                if (!address) { alert("Please enter a pickup address."); return; }
+                const { total } = computeTotal();
+                document.getElementById("co-address").textContent = address;
+                document.getElementById("co-items").textContent = totalItems() + " garment(s)";
+
+                const photoCount = cartUploadInput?.files?.length || 0;
+                document.getElementById("co-photos").textContent = photoCount ? `${photoCount} photo(s)` : "None";
+                const uploadResult = await uploadClothingPhotos(cartUploadInput?.files);
+                if (!uploadResult.success) {
+                    document.getElementById("co-photos").textContent += " (upload fallback)";
+                    console.warn(uploadResult.message);
+                }
+
+                document.getElementById("co-total").textContent = "₹" + total;
+
+                const checkoutModal = document.getElementById("checkout-modal");
+                const cBackdrop = document.getElementById("checkout-backdrop");
+                const cSheet = document.getElementById("checkout-sheet");
+                checkoutModal.classList.remove("hidden");
+                setTimeout(() => {
+                    cBackdrop.classList.add("opacity-100");
+                    cSheet.classList.remove("scale-95", "opacity-0");
+                    cSheet.classList.add("scale-100", "opacity-100");
+                }, 10);
+                document.body.classList.add("overflow-hidden");
+                sendNotification('Order ready', `Pickup scheduled for ${totalItems()} garment(s) at ${address}`);
+            }
+
+            document.getElementById("btn-checkout").addEventListener("click", triggerCheckout);
+            document.getElementById("cart-drawer-checkout").addEventListener("click", triggerCheckout);
+
+            document.getElementById("checkout-close-btn").addEventListener("click", () => {
+                const c = document.getElementById("checkout-backdrop");
+                const s = document.getElementById("checkout-sheet");
+                c.classList.remove("opacity-100"); s.classList.add("scale-95", "opacity-0"); s.classList.remove("scale-100", "opacity-100");
+                setTimeout(() => { document.getElementById("checkout-modal").classList.add("hidden"); }, 300);
+                document.body.classList.remove("overflow-hidden");
+                Object.keys(cartState).forEach(k => delete cartState[k]);
+                document.querySelectorAll(".qty-val").forEach(el => el.textContent = "0");
+                renderCart();
+            });
+            document.getElementById("checkout-backdrop").addEventListener("click", () => {
+                document.getElementById("checkout-close-btn").click();
+            });
+
+            // ── CART DRAWER (mobile) ──
+            const cartDrawer = document.getElementById("cart-drawer");
+            const cartDrawerPanel = document.getElementById("cart-drawer-panel");
+            const cartDrawerBackdrop = document.getElementById("cart-drawer-backdrop");
+
+            document.getElementById("btn-cart-open").addEventListener("click", () => {
+                cartDrawer.classList.remove("hidden");
+                cartDrawer.setAttribute("aria-hidden", "false");
+                setTimeout(() => {
+                    cartDrawerBackdrop.classList.add("opacity-100");
+                    cartDrawerPanel.classList.remove("translate-x-full");
+                }, 10);
+                document.body.classList.add("overflow-hidden");
+            });
+            function closeCartDrawer() {
+                cartDrawerBackdrop.classList.remove("opacity-100");
+                cartDrawerPanel.classList.add("translate-x-full");
+                setTimeout(() => { cartDrawer.classList.add("hidden"); cartDrawer.setAttribute("aria-hidden", "true"); }, 300);
+                document.body.classList.remove("overflow-hidden");
+            }
+            document.getElementById("btn-cart-close").addEventListener("click", closeCartDrawer);
+            cartDrawerBackdrop.addEventListener("click", closeCartDrawer);
+
+            // ── AUTH (login/logout) logic now lives in app.js ──
+
+            // ── CONTACT FORM ──
+            document.getElementById("contact-form").addEventListener("submit", e => {
+                e.preventDefault();
+                const s = document.getElementById("form-success");
+                s.classList.remove("hidden");
+                e.target.reset();
+                setTimeout(() => s.classList.add("hidden"), 5000);
+            });
+
+            // ── REVIEWS ──
+            const slides = document.querySelectorAll(".review-slide");
+            let revIdx = -1; // show all by default on desktop
+
+            document.getElementById("btn-rev-prev").addEventListener("click", () => {
+                if (window.innerWidth < 768) {
+                    revIdx = (revIdx - 1 + slides.length) % slides.length;
+                    slides.forEach((s, i) => s.classList.toggle("hidden", i !== revIdx));
+                }
+            });
+            document.getElementById("btn-rev-next").addEventListener("click", () => {
+                if (window.innerWidth < 768) {
+                    revIdx = (revIdx + 1) % slides.length;
+                    slides.forEach((s, i) => s.classList.toggle("hidden", i !== revIdx));
+                }
+            });
+
+            renderCart();
+        });
+    </script>
+    <script src="app.js"></script>
+</body>
+
+</html>

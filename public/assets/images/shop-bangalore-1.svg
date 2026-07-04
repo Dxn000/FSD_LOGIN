@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#bae6fd"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="240" fill="url(#sky)"/>
+  <rect x="40" y="90" width="320" height="110" rx="24" fill="#ffffff" stroke="#d1d5db" stroke-width="4"/>
+  <rect x="60" y="40" width="280" height="80" rx="18" fill="#fde68a"/>
+  <text x="200" y="80" font-family="Poppins, sans-serif" font-size="26" font-weight="700" fill="#1f2937" text-anchor="middle">Bengaluru Dhobi</text>
+  <line x1="70" y1="125" x2="330" y2="125" stroke="#111827" stroke-width="4"/>
+  <path d="M90 125 C120 115 140 135 170 125" fill="none" stroke="#ef4444" stroke-width="10" stroke-linecap="round"/>
+  <path d="M190 125 C220 115 240 135 270 125" fill="none" stroke="#10b981" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="95" cy="108" r="12" fill="#facc15"/>
+  <circle cx="195" cy="108" r="12" fill="#3b82f6"/>
+  <circle cx="255" cy="108" r="12" fill="#8b5cf6"/>
+  <rect x="70" y="145" width="90" height="60" rx="12" fill="#f3f4f6" stroke="#9ca3af" stroke-width="3"/>
+  <rect x="170" y="145" width="140" height="60" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="3"/>
+  <rect x="90" y="170" width="140" height="16" rx="8" fill="#6b7280"/>
+  <text x="200" y="190" font-family="Poppins, sans-serif" font-size="18" font-weight="700" fill="#1f2937" text-anchor="middle">Steam Press</text>
+</svg>
